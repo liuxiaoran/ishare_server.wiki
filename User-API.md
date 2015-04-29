@@ -24,10 +24,10 @@ password|密码
 }
 ```
 ### /UpdateContact `POST`
-参数|定义
----|---
-add|json array -> [{"phone":18500138081}]
-del|json array -> [{"phone":18500138081}]
+参数|定义|类型
+---|---|---
+add(可选)|要添加的联系人|json array -> [{"phone":18500138081}]
+del(可选)|要删除的联系人|json array -> [{"phone":18500138081}]
 响应：
 ```json
 {
