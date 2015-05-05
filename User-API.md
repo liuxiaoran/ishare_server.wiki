@@ -48,8 +48,6 @@ password|密码
 {
     "status": 0,   
     "message": "success",
-    "friends": [{"name":"mary","phone":"1314146747"}],
-    "invite_friends": [{"name":"mary","phone":"1314146747"}]
 }
 ```
 
