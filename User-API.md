@@ -47,7 +47,9 @@ password|密码
 ```json
 {
     "status": 0,   
-    "message": "success"
+    "message": "success",
+    "friends": [{"name":"mary","phone":"1314146747"}],
+    "invite_friends": [{"name":"mary","phone":"1314146747"}]
 }
 ```
 
