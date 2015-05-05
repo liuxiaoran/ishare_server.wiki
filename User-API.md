@@ -27,10 +27,21 @@ password|密码
 ```
 
 ### /UpdateContact `POST`
-参数|定义|类型
----|---|---
-add(可选)|要添加的联系人|json array -> [{"name":mary,"phone":18500138081}]
-del(可选)|要删除的联系人|json array -> [{"name":mary,"phone":18500138081}]
+此方法body部分为JSON字符串
+
+例子
+```
+{
+    "user_phone": "here is user phone",
+    "contacts": [{
+        "name": "路人甲",
+        "phone": "15512345678"
+    }, {
+        "name": "路人乙",
+        "phone": "15587654321"
+    }]
+}
+```
 
 响应：
 ```json
