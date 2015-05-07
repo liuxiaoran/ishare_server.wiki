@@ -10,3 +10,5 @@ province|省份
 city|城市
 location|地址
 share_type|可见人群（0:一度好友，1:二度好友，2:所有人）
+longitude|精度
+latitude|纬度
