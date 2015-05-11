@@ -2,7 +2,9 @@
 参数|定义
 ---|---
 owner|持卡者手机号
-name|店的名称
+shop_name|店的名称
+shop_longitude|店的经度
+shop_latitude|店的纬度
 ware_type|卡的类型（0:充值卡,1：会员卡）
 discount|折扣
 trade_type|行业类型（0:美容,1:美发,2:美甲,3:电影,4:亲子,5:其他）
