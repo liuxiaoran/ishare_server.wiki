@@ -32,7 +32,7 @@ password|密码
 例子
 ```
 {
-    "user_phone": "here is user phone",
+    "host_phone": "here is user phone",
     "contacts": [{
         "name": "路人甲",
         "phone": "15512345678"
