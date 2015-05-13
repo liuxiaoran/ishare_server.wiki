@@ -26,7 +26,7 @@ password|密码
 }
 ```
 
-### /UpdateContact `POST`
+### contact/Update_Contact_C `POST`
 此方法body部分为JSON字符串
 
 例子
