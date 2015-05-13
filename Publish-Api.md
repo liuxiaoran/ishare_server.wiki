@@ -1,4 +1,4 @@
-### PublishShareItem `POST`
+### Add_Card_C`POST`
 参数|定义
 ---|---
 owner|持卡者手机号
