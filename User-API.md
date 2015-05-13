@@ -12,7 +12,7 @@ password|密码
 }
 ```
 
-### user/Register_C `GET`
+### user/Register_C `POST`
 参数|定义
 ---|---
 phone|手机号
