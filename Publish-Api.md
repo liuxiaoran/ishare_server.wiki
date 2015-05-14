@@ -28,5 +28,39 @@ share_type|可见人群（0:一度好友，1:二度好友，2:所有人）例如
 
 ```
 
+### card/Query_Sort_Distance_C`POST`
+参数|定义
+---|---
+keyword|查找内容
+trade_type|商业类型
+longitude|经度
+latitude|纬度
+page_num|页数
+page_size|一页大小
+```
+{
+  "data":[
+                     {
+                        "id":**,
+                        "owner":**,
+                        "shop_name":**,
+                        "ware_type":**
+                        "discount":**
+                        "trade_type":**
+                        "shop_location":**
+                        "shop_longitude":**
+                        "owner_available":**
+                        "description":**
+                        "img":**
+                        "time":**
+                        "longitude":**
+                        "latitude":**
+                        "location":**
+                        "distance":**
+                     },
 
+         ]
+}
+
+```
 
