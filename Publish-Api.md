@@ -117,3 +117,21 @@ img|图片在七牛的链接
                     ]
 }
 
+```
+### card/Query_By_Phone `POST`
+参数|定义
+---|---
+phone|持卡者手机号
+page_num|页数
+page_size|每页的个数
+```
+{
+  "owner_available":[
+                       {
+                          "location":**,
+                          "time":**,
+                          "longitude":**,
+                          "latitude":**
+                       },
+                    ]
+}
