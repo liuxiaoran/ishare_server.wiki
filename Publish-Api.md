@@ -25,7 +25,14 @@ share_type|可见人群（0:一度好友，1:二度好友，2:所有人）例如
 
                   ]
 }
+```
 
+返回结果:
+```json
+{
+    "status": 0,   
+    "message": "success"
+}
 ```
 
 ### card/Query_Sort_Distance_C`GET`
