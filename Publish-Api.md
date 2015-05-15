@@ -125,23 +125,23 @@ phone|持卡者手机号
 page_num|页数
 page_size|每页的个数
 
-返回结果：
+返回结果
 ```json
 {
-  "status":***;
-  "message":***;
+  "status":"***",
+  "message":"***",
   "data":[
                      {
-                        "id":**,
-                        "owner":**,
-                        "shop_name":**,
-                        "ware_type":**
-                        "discount":**
-                        "trade_type":**
-                        "shop_location":**(商店经度)
-                        "description":**
-                        "img":**
-                        "share_type":**
+                        "id":"**",
+                        "owner":"**",
+                        "shop_name":"**",
+                        "ware_type":"**",
+                        "discount":"**",
+                        "trade_type":"**",
+                        "shop_location":"**(商店经度)",
+                        "description":"**",
+                        "img":"**",
+                        "share_type":"**"
                      },
 
          ]
