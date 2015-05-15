@@ -64,3 +64,105 @@ page_size|每页显示个数
 
 ```
 
+
+### card/Query_Sort_Distance_C`POST`
+参数|定义
+---|---
+keyword|查找内容
+trade_type|商业类型
+longitude|经度
+latitude|纬度
+page_num|页数
+page_size|每页显示个数
+```
+{
+  "data":[
+                     {
+                        "id":**,
+                        "owner":**,
+                        "shop_name":**,
+                        "ware_type":**
+                        "discount":**
+                        "trade_type":**
+                        "shop_location":**(商店经度)
+                        "shop_longitude":**(商店纬度)
+                        "owner_available":**(该字段没有值)
+                        "description":**
+                        "img":**
+                        "time":**
+                        "longitude":**(卡主经度)
+                        "latitude":**(卡主纬度)
+                        "location":**(卡主位置)
+                        "distance":**(距离)
+                     },
+
+         ]
+}
+
+```
+### card/Query_Sort_Distance_C`POST`
+参数|定义
+---|---
+keyword|查找内容
+trade_type|商业类型
+longitude|经度
+latitude|纬度
+page_num|页数
+page_size|每页显示个数
+```
+{
+  "data":[
+                     {
+                        "id":**,
+                        "owner":**,
+                        "shop_name":**,
+                        "ware_type":**
+                        "discount":**
+                        "trade_type":**
+                        "shop_location":**(商店经度)
+                        "shop_longitude":**(商店纬度)
+                        "owner_available":**(该字段没有值)
+                        "description":**
+                        "img":**
+                        "time":**
+                        "longitude":**(卡主经度)
+                        "latitude":**(卡主纬度)
+                        "location":**(卡主位置)
+                        "distance":**(距离)
+                     },
+
+         ]
+}
+
+```
+### card/Query_Sort_Discount_C`POST`
+参数|定义
+---|---
+keyword|查找内容
+trade_type|商业类型
+page_num|页数
+page_size|每页显示个数
+```
+{
+  "data":[
+                     {
+                        "id":**,
+                        "owner":**,
+                        "shop_name":**,
+                        "ware_type":**
+                        "discount":**
+                        "trade_type":**
+                        "shop_location":**(商店经度)
+                        "shop_longitude":**(商店纬度)
+                        "owner_available":**(该字段没有值)
+                        "description":**
+                        "img":**
+                        "time":**
+                        "longitude":**(卡主经度)
+                        "latitude":**(卡主纬度)
+                        "location":**(卡主位置)
+                        "distance":**(距离)
+                     },
+
+         ]
+}
