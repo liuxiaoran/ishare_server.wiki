@@ -37,26 +37,30 @@ longitude|经度
 latitude|纬度
 page_num|页数
 page_size|每页显示个数
-```
+
+返回结果
+```json
 {
+  "status":"**",
+  "message":"**",
   "data":[
                      {
-                        "id":**,
-                        "owner":**,
-                        "shop_name":**,
-                        "ware_type":**
-                        "discount":**
-                        "trade_type":**
-                        "shop_location":**(商店经度)
-                        "shop_longitude":**(商店纬度)
-                        "owner_available":**(该字段没有值)
-                        "description":**
-                        "img":**
-                        "time":**
-                        "longitude":**(卡主经度)
-                        "latitude":**(卡主纬度)
-                        "location":**(卡主位置)
-                        "distance":**(距离)
+                        "id":"**",
+                        "owner":"**",
+                        "shop_name":"**",
+                        "ware_type":"**",
+                        "discount":"**",
+                        "trade_type":"**",
+                        "shop_location":"**(商店经度)",
+                        "shop_longitude":"**(商店纬度)",
+                        "owner_available":"**(该字段没有值)",
+                        "description":"**",
+                        "img":"**",
+                        "time":"**",
+                        "longitude":"**(卡主经度)",
+                        "latitude":"**(卡主纬度)",
+                        "location":"**(卡主位置)",
+                        "distance":"**(距离)"
                      },
 
          ]
