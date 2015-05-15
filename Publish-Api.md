@@ -94,25 +94,26 @@ page_size|每页显示个数
 ### card/Update_Card_C`POST`
 参数|定义
 ---|---
-keyword|查找内容
-trade_type|商业类型
-page_num|页数
-page_size|每页显示个数
+owner|持卡者手机号
+shop_name|店的名称
+shop_longitude|店的经度
+shop_latitude|店的纬度
+ware_type|卡的类型（0:充值卡,1：会员卡）
+discount|折扣
+trade_type|行业类型（0:美容,1:美发,2:美甲,3:电影,4:亲子,5:其他）
+shop_location|商店位置
+owner_available|持卡者有空时间地点
+description|卡的描述
+img|图片在七牛的链接
 ```
 {
-  "data":[
-                     {
-                        "owner":**,
-                        "shop_name":**,
-                        "ware_type":**
-                        "discount":**
-                        "trade_type":**
-                        "shop_location":**(商店经度)
-                        "description":**
-                        "img":**
-                        "share_type":**
-                     },
-
-         ]
+  "owner_available":[
+                       {
+                          "location":**,
+                          "time":**,
+                          "longitude":**,
+                          "latitude":**
+                       },
+                    ]
 }
 
