@@ -88,3 +88,32 @@ page_size|每页显示个数
 
          ]
 }
+
+
+```
+### card/Update_Card_C`POST`
+参数|定义
+---|---
+keyword|查找内容
+trade_type|商业类型
+page_num|页数
+page_size|每页显示个数
+```
+{
+  "data":[
+                     {
+                        "id":**,
+                        "owner":**,
+                        "shop_name":**,
+                        "ware_type":**
+                        "discount":**
+                        "trade_type":**
+                        "shop_location":**(商店经度)
+                        "description":**
+                        "img":**
+                        "share_type":**
+                     },
+
+         ]
+}
+
