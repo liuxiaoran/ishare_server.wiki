@@ -121,7 +121,6 @@ page_size|每页显示个数
                         "trade_type":**
                         "shop_location":**(商店经度)
                         "shop_longitude":**(商店纬度)
-                        "owner_available":**(该字段没有值)
                         "description":**
                         "img":**
                         "time":**
@@ -153,15 +152,9 @@ page_size|每页显示个数
                         "discount":**
                         "trade_type":**
                         "shop_location":**(商店经度)
-                        "shop_longitude":**(商店纬度)
-                        "owner_available":**(该字段没有值)
                         "description":**
                         "img":**
-                        "time":**
-                        "longitude":**(卡主经度)
-                        "latitude":**(卡主纬度)
-                        "location":**(卡主位置)
-                        "distance":**(距离)
+                        "share_type":**
                      },
 
          ]
