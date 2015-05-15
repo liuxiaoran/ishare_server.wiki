@@ -126,12 +126,19 @@ page_num|页数
 page_size|每页的个数
 ```
 {
-  "owner_available":[
-                       {
-                          "location":**,
-                          "time":**,
-                          "longitude":**,
-                          "latitude":**
-                       },
-                    ]
+  "data":[
+                     {
+                        "id":**,
+                        "owner":**,
+                        "shop_name":**,
+                        "ware_type":**
+                        "discount":**
+                        "trade_type":**
+                        "shop_location":**(商店经度)
+                        "description":**
+                        "img":**
+                        "share_type":**
+                     },
+
+         ]
 }
