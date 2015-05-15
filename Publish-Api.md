@@ -125,8 +125,10 @@ phone|持卡者手机号
 page_num|页数
 page_size|每页的个数
 ```
-返回结果：
+返回结果
 {
+  "status":***;
+  "message":***;
   "data":[
                      {
                         "id":**,
