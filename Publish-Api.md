@@ -28,7 +28,7 @@ share_type|可见人群（0:一度好友，1:二度好友，2:所有人）例如
 
 ```
 
-### card/Query_Sort_Distance_C`POST`
+### card/Query_Sort_Distance_C`GET`
 参数|定义
 ---|---
 keyword|查找内容
@@ -63,7 +63,7 @@ page_size|每页显示个数
 }
 
 ```
-### card/Query_Sort_Discount_C`POST`
+### card/Query_Sort_Discount_C`GET`
 参数|定义
 ---|---
 keyword|查找内容
@@ -118,13 +118,14 @@ img|图片在七牛的链接
 }
 
 ```
-### card/Query_By_Phone `POST`
+### card/Query_By_Phone `GET`
 参数|定义
 ---|---
 phone|持卡者手机号
 page_num|页数
 page_size|每页的个数
 ```
+返回结果：
 {
   "data":[
                      {
