@@ -102,7 +102,6 @@ page_size|每页显示个数
 {
   "data":[
                      {
-                        "id":**,
                         "owner":**,
                         "shop_name":**,
                         "ware_type":**
