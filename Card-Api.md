@@ -88,21 +88,22 @@ page_size|每页显示个数
   "message":"**",
   "data":[
                      {
-                        "id":"**",
+                        "id":12313,
                         "owner":"**",
                         "shop_name":"**",
-                        "ware_type":"**",
-                        "discount":"**",
-                        "trade_type":"**",
+                        "ware_type":1,
+                        "discount":0.8,
+                        "trade_type":1,
                         "shop_location":"**(商店经度)",
                         "shop_longitude":"**(商店纬度)",
+                        "shop_latitude":"**",
                         "description":"**",
                         "img":"**",
                         "time":"**",
-                        "longitude":"**(卡主经度)",
-                        "latitude":"**(卡主纬度)",
-                        "location":"**(卡主位置)",
-                        "distance":"**(距离)"
+                        "longitude(卡主经度)":132.53453,
+                        "latitude(卡主纬度)":123.44223,
+                        "location(卡主位置)":"**",
+                        "distance(距离)":12.345
                      },
 
          ]
