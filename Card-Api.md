@@ -96,7 +96,6 @@ page_size|每页显示个数
                         "trade_type":"**",
                         "shop_location":"**(商店经度)",
                         "shop_longitude":"**(商店纬度)",
-                        "owner_available":"**(该字段没有值)",
                         "description":"**",
                         "img":"**",
                         "time":"**",
