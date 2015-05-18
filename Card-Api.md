@@ -148,7 +148,7 @@ img|图片在七牛的链接
 }
 ```
 
-### card/Query_By_Phone `GET`
+### card/Query_By_Phone_C `GET`
 参数|定义
 ---|---
 phone|持卡者手机号
