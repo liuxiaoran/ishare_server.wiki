@@ -74,7 +74,7 @@ page_size|每页显示个数
 
 ```
 
-### card/Query_Sort_Distance_C`GET`
+### card/Query_Card_Sort_Distance_C`GET`
 参数|定义
 ---|---
 keyword|查找内容
@@ -113,7 +113,7 @@ page_size|每页显示个数
 }
 
 ```
-### card/Query_Sort_Discount_C`GET`
+### card/Query_Card_Sort_Discount_C`GET`
 参数|定义
 ---|---
 keyword|查找内容
