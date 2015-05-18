@@ -35,6 +35,45 @@ share_type|可见人群（0:一度好友，1:二度好友，2:所有人）例如
 }
 ```
 
+### card/Query_Card_Sort_Composite_C `GET`
+参数|定义
+---|---
+keyword|查找内容
+longitude|经度
+latitude|纬度
+page_num|页数
+page_size|每页显示个数
+
+返回结果
+```json
+{
+  "status": 1,
+  "message":"**",
+  "data":[
+                     {
+                        "id":123123,
+                        "owner":"**",
+                        "shop_name":"**",
+                        "ware_type":1,
+                        "discount":0.8,
+                        "trade_type":1,
+                        "shop_location(商店位置)":"**",
+                        "shop_longitude(商店经度)":135.7555,
+                        "shop_latitude(商店纬度)":135.7555,
+                        "description":"**",
+                        "img":"**",
+                        "time":"**",
+                        "longitude(卡主经度)":123.1222,
+                        "latitude(卡主纬度)":33.2444,
+                        "location(卡主位置)":"**",
+                        "distance(距离)":12.54
+                     },
+
+         ]
+}
+
+```
+
 ### card/Query_Sort_Distance_C`GET`
 参数|定义
 ---|---
