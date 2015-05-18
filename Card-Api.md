@@ -118,6 +118,8 @@ page_size|每页显示个数
 ---|---
 keyword|查找内容
 trade_type|商业类型
+longitude|经度
+latitude|纬度
 page_num|页数
 page_size|每页显示个数
 
