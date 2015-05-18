@@ -48,7 +48,7 @@ page_size|每页显示个数
 返回结果
 ```json
 {
-  "status":1,
+  "status": 1,
   "message":"**",
   "data":[
                      {
@@ -85,7 +85,7 @@ page_size|每页显示个数
 返回结果
 ```json
 {
-  "status":1,
+  "status": 1,
   "message":"**",
   "data":[
                      {
