@@ -39,7 +39,7 @@ share_type|可见人群（0:一度好友，1:二度好友，2:所有人）例如
 参数|定义
 ---|---
 keyword|查找内容
-trade_type|商业类型
+trade_type|商业类型,(-1:所有的)
 longitude|经度
 latitude|纬度
 page_num|页数
