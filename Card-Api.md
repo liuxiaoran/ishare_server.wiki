@@ -60,6 +60,7 @@ page_size|每页显示个数
                         "shop_location(商店位置)":"**",
                         "shop_longitude(商店经度)":135.7555,
                         "shop_latitude(商店纬度)":135.7555,
+                        "shop_latitude(商店距离)":24.6
                         "description":"**",
                         "img":"**",
                         "time":"**",
@@ -100,6 +101,7 @@ page_size|每页显示个数
                         "shop_location(商店位置)":"**",
                         "shop_longitude(商店经度)":135.7555,
                         "shop_latitude(商店纬度)":135.7555,
+                        "shop_distance(商店距离)":12.6
                         "description":"**",
                         "img":"**",
                         "time":"**",
