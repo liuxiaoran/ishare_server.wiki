@@ -1,4 +1,4 @@
-### shop/Query_Sort_Composite_C `GET`
+### shop/Query_Shop_Sort_Composite_C `GET`
 参数|定义
 ---|---
 keyword|查找内容
