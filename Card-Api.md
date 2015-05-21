@@ -222,3 +222,16 @@ page_size|每页的个数
          ]
 }
 ```
+
+### card/Borrow_Card_C `POST`
+参数|定义
+---|---
+phone|借主
+id|要借的卡的id
+
+返回结果
+```json
+{
+   "status":1,
+   "message":""
+}```
