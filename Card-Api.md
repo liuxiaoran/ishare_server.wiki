@@ -55,7 +55,11 @@ page_size|每页显示个数
   "data":[
                      {
                         "id":123123,
-                        "owner":"**",
+                        "owner":{
+                            "name":"nickname",
+                            "avatar":"http://qiniu.avatar.com"
+                         },
+                        "card_status":"未借出",
                         "shop_name":"**",
                         "ware_type":1,
                         "discount":0.8,
@@ -64,13 +68,14 @@ page_size|每页显示个数
                         "shop_longitude(商店经度)":135.7555,
                         "shop_latitude(商店纬度)":135.7555,
                         "shop_latitude(商店距离)":24.6,
+                        "shop_distance":123.3,
                         "description":"**",
                         "img":["http://img.tupian.com","http://img.tupian2.com"],
                         "time":"**",
                         "longitude(卡主经度)":123.1222,
                         "latitude(卡主纬度)":33.2444,
                         "location(卡主位置)":"**",
-                        "distance(距离)":12.54
+                        "owner_distance(距离)":12.54
                      },
 
          ]
@@ -96,7 +101,11 @@ page_size|每页显示个数
   "data":[
                      {
                         "id":123123,
-                        "owner":"**",
+                        "owner":{
+                            "name":"nickname",
+                            "avatar":"http://qiniu.avatar.com"
+                         },
+                        "card_status":"未借出",
                         "shop_name":"**",
                         "ware_type":1,
                         "discount":0.8,
@@ -104,15 +113,17 @@ page_size|每页显示个数
                         "shop_location(商店位置)":"**",
                         "shop_longitude(商店经度)":135.7555,
                         "shop_latitude(商店纬度)":135.7555,
-                        "shop_distance(商店距离)":12.6,
+                        "shop_latitude(商店距离)":24.6,
+                        "shop_distance":123.3,
                         "description":"**",
                         "img":["http://img.tupian.com","http://img.tupian2.com"],
                         "time":"**",
                         "longitude(卡主经度)":123.1222,
                         "latitude(卡主纬度)":33.2444,
                         "location(卡主位置)":"**",
-                        "distance(距离)":12.54
+                        "owner_distance(距离)":12.54
                      },
+
 
          ]
 }
@@ -134,25 +145,7 @@ page_size|每页显示个数
   "status": 1,
   "message":"**",
   "data":[
-                     {
-                        "id":12313,
-                        "owner":"**",
-                        "shop_name":"**",
-                        "ware_type":1,
-                        "discount":0.8,
-                        "trade_type":1,
-                        "shop_location(商店位置)":"**",
-                        "shop_longitude(商店经度)":135.7555,
-                        "shop_latitude(商店纬度)":135.7555,
-                        "shop_distance(商店距离)":23.6,
-                        "description":"**",
-                        "img":["http://img.tupian.com","http://img.tupian2.com"],
-                        "time":"**",
-                        "longitude(卡主经度)":132.53453,
-                        "latitude(卡主纬度)":123.44223,
-                        "location(卡主位置)":"**",
-                        "distance(距离)":12.345
-                     },
+                    同上
 
          ]
 }
@@ -208,17 +201,30 @@ page_size|每页的个数
   "message":"***",
   "data":[
                      {
-                        "id":"**",
-                        "owner":"**",
+                        "id":123123,
+                        "owner":{
+                            "name":"nickname",
+                            "avatar":"http://qiniu.avatar.com"
+                         },
+                        "card_status":"未借出",
                         "shop_name":"**",
-                        "ware_type":"**",
-                        "discount":"**",
-                        "trade_type":"**",
-                        "shop_location":"**(商店经度)",
+                        "ware_type":1,
+                        "discount":0.8,
+                        "trade_type":1,
+                        "shop_location(商店位置)":"**",
+                        "shop_longitude(商店经度)":135.7555,
+                        "shop_latitude(商店纬度)":135.7555,
+                        "shop_latitude(商店距离)":24.6,
+                        "shop_distance":123.3,
                         "description":"**",
                         "img":["http://img.tupian.com","http://img.tupian2.com"],
-                        "share_type":"**"
+                        "time":"**",
+                        "longitude(卡主经度)":123.1222,
+                        "latitude(卡主纬度)":33.2444,
+                        "location(卡主位置)":"**",
+                        "owner_distance(距离)":12.54
                      },
+
 
          ]
 }
