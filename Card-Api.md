@@ -15,6 +15,7 @@ img|图片在七牛的链接
 share_type|可见人群（0:一度好友，1:二度好友，2:所有人）例如["0","1"]
 ```
 {
+  "img":["http://img.tupian.com","http://img.tuxiang.com"],
   "owner_available":[
                      {
                         "location":**,
@@ -64,7 +65,7 @@ page_size|每页显示个数
                         "shop_latitude(商店纬度)":135.7555,
                         "shop_latitude(商店距离)":24.6,
                         "description":"**",
-                        "img":"**",
+                        "img":["http://img.tupian.com","http://img.tupian2.com"],
                         "time":"**",
                         "longitude(卡主经度)":123.1222,
                         "latitude(卡主纬度)":33.2444,
@@ -105,7 +106,7 @@ page_size|每页显示个数
                         "shop_latitude(商店纬度)":135.7555,
                         "shop_distance(商店距离)":12.6,
                         "description":"**",
-                        "img":"**",
+                        "img":["http://img.tupian.com","http://img.tupian2.com"],
                         "time":"**",
                         "longitude(卡主经度)":123.1222,
                         "latitude(卡主纬度)":33.2444,
@@ -145,7 +146,7 @@ page_size|每页显示个数
                         "shop_latitude(商店纬度)":135.7555,
                         "shop_distance(商店距离)":23.6,
                         "description":"**",
-                        "img":"**",
+                        "img":["http://img.tupian.com","http://img.tupian2.com"],
                         "time":"**",
                         "longitude(卡主经度)":132.53453,
                         "latitude(卡主纬度)":123.44223,
@@ -215,7 +216,7 @@ page_size|每页的个数
                         "trade_type":"**",
                         "shop_location":"**(商店经度)",
                         "description":"**",
-                        "img":"**",
+                        "img":["http://img.tupian.com","http://img.tupian2.com"],
                         "share_type":"**"
                      },
 
