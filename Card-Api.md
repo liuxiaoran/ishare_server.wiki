@@ -69,7 +69,7 @@ page_size|每页显示个数
                         "shop_distance":123.3,
                         "description":"**",
                         "img":["http://img.tupian.com","http://img.tupian2.com"],
-                        "publish_time(发卡时间)":"2014-02-10 12:23:10"
+                        "publish_time(发卡时间)":"2014-02-10 12:23:10",
                         "owner_longitude(卡主经度)":123.1222,
                         "owner_latitude(卡主纬度)":33.2444,
                         "available_addr(卡主空闲位置)":"**",
@@ -114,7 +114,7 @@ page_size|每页显示个数
                         "shop_distance":123.3,
                         "description":"**",
                         "img":["http://img.tupian.com","http://img.tupian2.com"],
-                        "publish_time(发卡时间)":"2014-02-10 12:23:10"
+                        "publish_time(发卡时间)":"2014-02-10 12:23:10",
                         "owner_longitude(卡主经度)":123.1222,
                         "owner_latitude(卡主纬度)":33.2444,
                         "available_addr(卡主空闲位置)":"**",
@@ -198,7 +198,7 @@ page_size|每页的个数
   "status":1,
   "message":"***",
   "data":[
-                     {
+                      {
                         "id":123123,
                         "owner_name":"nickname",
                         "owner_avatar":"http://qiniu.avatar.com",
@@ -214,12 +214,14 @@ page_size|每页的个数
                         "shop_distance":123.3,
                         "description":"**",
                         "img":["http://img.tupian.com","http://img.tupian2.com"],
-                        "time":"**",
-                        "longitude(卡主经度)":123.1222,
-                        "latitude(卡主纬度)":33.2444,
-                        "location(卡主位置)":"**",
+                        "publish_time(发卡时间)":"2014-02-10 12:23:10",
+                        "owner_longitude(卡主经度)":123.122,
+                        "owner_latitude(卡主纬度)":33.2444,
+                        "available_addr(卡主空闲位置)":"**",
+                        "available_time(卡主空闲时间)":"**",
                         "owner_distance(距离)":12.54
                      },
+
 
 
          ]
