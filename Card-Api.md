@@ -55,10 +55,8 @@ page_size|每页显示个数
   "data":[
                      {
                         "id":123123,
-                        "owner":{
-                            "name":"nickname",
-                            "avatar":"http://qiniu.avatar.com"
-                         },
+                        "owner_name":"nickname",
+                        "owner_avatar":"http://qiniu.avatar.com",
                         "card_status":"未借出",
                         "shop_name":"**",
                         "ware_type":1,
@@ -101,10 +99,8 @@ page_size|每页显示个数
   "data":[
                      {
                         "id":123123,
-                        "owner":{
-                            "name":"nickname",
-                            "avatar":"http://qiniu.avatar.com"
-                         },
+                        "owner_name":"nickname",
+                        "owner_avatar":"http://qiniu.avatar.com",
                         "card_status":"未借出",
                         "shop_name":"**",
                         "ware_type":1,
@@ -202,10 +198,8 @@ page_size|每页的个数
   "data":[
                      {
                         "id":123123,
-                        "owner":{
-                            "name":"nickname",
-                            "avatar":"http://qiniu.avatar.com"
-                         },
+                        "owner_name":"nickname",
+                        "owner_avatar":"http://qiniu.avatar.com",
                         "card_status":"未借出",
                         "shop_name":"**",
                         "ware_type":1,
