@@ -57,6 +57,7 @@ page_size|每页显示个数
                         "id":123123,
                         "owner_name":"nickname",
                         "owner_avatar":"http://qiniu.avatar.com",
+                        "owner_id(卡主的id)":"1314145",
                         "card_status":"未借出",
                         "shop_name":"**",
                         "ware_type":1,
@@ -102,6 +103,7 @@ page_size|每页显示个数
                         "id":123123,
                         "owner_name":"nickname",
                         "owner_avatar":"http://qiniu.avatar.com",
+                        "owner_id(卡主的id)":"1314145",
                         "card_status":"未借出",
                         "shop_name":"**",
                         "ware_type":1,
@@ -202,6 +204,7 @@ page_size|每页的个数
                         "id":123123,
                         "owner_name":"nickname",
                         "owner_avatar":"http://qiniu.avatar.com",
+                        "owner_id(卡主的id)":"1314145",
                         "card_status":"未借出",
                         "shop_name":"**",
                         "ware_type":1,
@@ -231,7 +234,8 @@ page_size|每页的个数
 ### card/Borrow_Card_C `POST`
 参数|定义
 ---|---
-phone|借主
+borrower_id|借主id
+owner_id|持卡人id
 id|要借的卡的id
 
 返回结果
