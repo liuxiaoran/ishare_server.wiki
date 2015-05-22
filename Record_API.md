@@ -29,7 +29,7 @@ status|要修改记录的状态(3=取消申请，2=申请借卡,1=归还,-1=借�
 }
 ```
 
-### card/Update_Record_C `POST`
+### card/query_Record_C `POST`
 参数|定义
 ---|---
 borrow_id|借卡人的id
