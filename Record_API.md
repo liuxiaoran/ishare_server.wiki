@@ -39,7 +39,7 @@ type|3=取消申请，2=申请借卡,1=归还,-1=借出，-2=同意借卡，-3=�
 ```json
 {
    "status":1,
-   "message":""
+   "message":"",
    "data":[
                      {
                         "id":1,
@@ -57,9 +57,9 @@ type|3=取消申请，2=申请借卡,1=归还,-1=借出，-2=同意借卡，-3=�
                         "reject_time":"2012-2-12 06:21:12",
                         "shop_name":"**",
                         "ware_type":1,
-                        "discount"":0.8,
+                        "discount":0.8,
                         "trade_type":2,
-                        "shop_location":"***"
+                        "shop_location":"***",
                         "shop_longitude":120.12,
                         "shop_latitude":123.12,
                         "img":"**",
