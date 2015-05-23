@@ -54,7 +54,7 @@ page_size|每页显示个数
   "message":"**",
   "data":[
                      {
-                        "id":123123,
+                        "card_id":123123,
                         "owner_name":"nickname",
                         "owner_avatar":"http://qiniu.avatar.com",
                         "owner_id(卡主的id)":"1314145",
@@ -100,7 +100,7 @@ page_size|每页显示个数
   "message":"**",
   "data":[
                      {
-                        "id":123123,
+                        "card_id":123123,
                         "owner_name":"nickname",
                         "owner_avatar":"http://qiniu.avatar.com",
                         "owner_id(卡主的id)":"1314145",
