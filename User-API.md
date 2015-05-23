@@ -26,6 +26,23 @@ password|密码
 }
 ```
 
+### user/Query_User_C `POST`
+
+响应：
+```json
+{
+    "status": 0,   
+    "message": "success",
+    "data":{
+                 "open_id":"asd4562",
+                 "phone":"12345667890",
+                 "nickname":"**",
+                 "avatar":"1s43rdf5t4",
+                 "gender":1
+           }
+}
+```
+
 ### user/Update_User_C `POST`
 参数|定义
 ---|---
