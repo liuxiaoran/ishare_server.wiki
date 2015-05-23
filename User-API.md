@@ -26,6 +26,21 @@ password|密码
 }
 ```
 
+### user/Update_User_C `POST`
+参数|定义
+---|---
+phone|手机号
+nickname|昵称
+avatar|图片地址
+gender|性别
+
+响应：
+```json
+{
+    "status": 0,   
+    "message": "success"
+}
+```
 ### contact/Update_Contact_C `POST`
 此方法body部分为JSON字符串
 
