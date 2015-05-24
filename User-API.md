@@ -7,7 +7,7 @@ openid|wechat id
 ```json
 {
     "status": 0,   
-    "message": "success"
+    "message": "success",
     "key":""
 }
 ```
