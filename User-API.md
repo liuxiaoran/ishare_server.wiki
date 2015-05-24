@@ -1,14 +1,14 @@
 ### user/Login_C `POST`
 参数|定义
 ---|---
-phone|手机号
-password|密码
+openid|wechat id
 
 响应：
 ```json
 {
     "status": 0,   
     "message": "success"
+    "key":""
 }
 ```
 
