@@ -19,20 +19,6 @@ phone_type|手机类型（1=安卓，0=ios）
 }
 ```
 
-### user/Register_C `POST`
-参数|定义
----|---
-phone|手机号
-password|密码
-
-响应：
-```json
-{
-    "status": 0,   
-    "message": "success"
-}
-```
-
 ### user/Query_User_C `GET`
 
 响应：
