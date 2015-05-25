@@ -13,7 +13,7 @@ phone_type|手机类型（1=安卓，0=ios）
                  "key":"asd4562",
                  "phone":"12345667890",
                  "nickname":"**",
-                 "avatar":"1s43rdf5t4"
+                 "avatar":"1s43rdf5t4",
                  "gender(1=男，0=女)":1
            }
 }
