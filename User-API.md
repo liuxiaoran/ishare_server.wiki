@@ -14,7 +14,7 @@ phone_type|手机类型（1=安卓，0=ios）
                  "phone":"12345667890",
                  "nickname":"**",
                  "avatar":"1s43rdf5t4",
-                 "gender(1=男，0=女)":1
+                 "gender":男
            }
 }
 ```
