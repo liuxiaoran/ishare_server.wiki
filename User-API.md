@@ -26,7 +26,7 @@ password|密码
 }
 ```
 
-### user/Query_User_C `POST`
+### user/Query_User_C `GET`
 
 响应：
 ```json
