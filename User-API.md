@@ -2,13 +2,19 @@
 参数|定义
 ---|---
 openid|wechat id
+phone_type|手机类型（1=安卓，0=ios）
 
 响应：
 ```json
 {
     "status": 0,   
     "message": "success",
-    "key":""
+    "data":{
+                 "key":"asd4562",
+                 "phone":"12345667890",
+                 "nickname":"**",
+                 "avatar":"1s43rdf5t4"
+           }
 }
 ```
 
