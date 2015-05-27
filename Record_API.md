@@ -73,6 +73,7 @@ type|3=取消申请，2=申请借卡,1=归还,-1=借出，-2=同意借卡，-3=�
 ### record/Record_C/add (添加借卡记录)
 参数|定义
 ---|---
+borrow_id|借主的id
 lend_id|卡主的id
 card_id|卡的id
 
