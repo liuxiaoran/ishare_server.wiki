@@ -1,7 +1,7 @@
 ### card/Add_Card_C`POST`
 参数|定义
 ---|---
-owner|持卡者手机号
+owner|openid
 shop_name|店的名称
 shop_longitude|店的经度
 shop_latitude|店的纬度   
