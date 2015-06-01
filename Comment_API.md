@@ -1,4 +1,4 @@
-#### 用户评论 /user/Comment POST
+#### 用户发表评论 /user/Comment_C POST
 参数名称|数据类型|备注
 ---|---|---
 card_id|int|评论的卡的id
@@ -11,5 +11,32 @@ rating|float|用户评分, 0-5的一位小数, 如3.5，4.5
 {
     "status": 0,
     "message": "success"
+}
+```
+
+
+#### 获取该卡片的用户评价信息  /user/Comment_C/get POST
+参数名称|数据类型|备注
+---|---|---
+card_id|int|卡的id
+page_num|int|页码, 默认值为1
+page_size|int|页面的大小, 默认值为10
+
+返回值
+```json
+{
+    "status": 0,
+    "message": "success",
+    "data": 
+    [
+        {
+            "id": "1",
+            "card_id": "48",
+            "nickname": "杨俊林",
+            "comment": "这个卡很不错",
+            "rating": "3.5",
+            "time": "2015-05-30 19:27:13",
+        },
+    ]
 }
 ```
