@@ -74,7 +74,9 @@ page_size|每页显示个数
                         "owner_latitude(卡主纬度)":33.2444,
                         "available_addr(卡主空闲位置)":"**",
                         "available_time(卡主空闲时间)":"**",
-                        "owner_distance(距离)":12.54
+                        "owner_distance(距离)":12.54,
+                        "rating_average": "0.000",
+                        "rating_num": "0",
                      },
 
          ]
@@ -120,7 +122,9 @@ page_size|每页显示个数
                         "owner_latitude(卡主纬度)":33.2444,
                         "available_addr(卡主空闲位置)":"**",
                         "available_time(卡主空闲时间)":"**",
-                        "owner_distance(距离)":12.54
+                        "owner_distance(距离)":12.54,
+                        "rating_average": "0.000",
+                        "rating_num": "0",
                      },
 
 
