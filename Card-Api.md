@@ -75,8 +75,8 @@ page_size|每页显示个数
                         "available_addr(卡主空闲位置)":"**",
                         "available_time(卡主空闲时间)":"**",
                         "owner_distance(距离)":12.54,
-                        "rating_average": 0.000,
-                        "rating_num": 0,
+                        "rating_average": 2.5,(0-5之间)
+                        "rent_num": 0,
                         "comment_count":8
                      },
 
@@ -124,8 +124,8 @@ page_size|每页显示个数
                         "available_addr(卡主空闲位置)":"**",
                         "available_time(卡主空闲时间)":"**",
                         "owner_distance(距离)":12.54,
-                        "rating_average": 0.000,
-                        "rating_num": 0,
+                        "rating_average": 2.5,(0-5之间)
+                        "rent_num": 0,
                         "comment_count":8
                      },
 
@@ -228,8 +228,8 @@ page_size|每页的个数
                         "available_addr(卡主空闲位置)":"**",
                         "available_time(卡主空闲时间)":"**",
                         "owner_distance(距离)":12.54,
-                        "rating_average": 0.000,
-                        "rating_num": 0,
+                        "rating_average": 2.5,(0-5之间)
+                        "rent_num": 0,
                         "comment_count":8
                      },
 
