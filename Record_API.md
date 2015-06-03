@@ -48,10 +48,14 @@ page_num|每页的个数
 "trade_type": "1",
 "status": "0",
 "borrow_id": "13141467427",
+"borrow_name": "张三",
+"borrow_avatar": null,
 "lend_id": "18811791727",
+"lend_name":"李四",
+"lend_avatar":null,
+"lend_distance": 0.455931831916
 "avatar": null,
 "shop_distance": 1.20453200946,
-"owner_distance": 0.455931831916
 }
 ]
 }
