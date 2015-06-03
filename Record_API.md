@@ -54,7 +54,13 @@ page_num|每页的个数
 "lend_name":"李四",
 "lend_avatar":null,
 "lend_distance": 0.455931831916,
-"shop_distance": 1.20453200946
+"shop_distance": 1.20453200946,
+"status": 1,
+"t_apply": 2015-05-26 16:54:03,
+"t_get": 2015-05-26 16:54:03,
+"t_use": 2015-05-26 16:54:03,
+"t_finish": 2015-05-26 16:54:03,
+"t_cancel": 2015-05-26 16:54:03,
 }
 ]
 }
