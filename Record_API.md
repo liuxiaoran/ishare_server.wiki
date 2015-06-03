@@ -44,6 +44,7 @@ page_num|每页的个数
 {
 "id": "1",
 "shop_name": "唯实国际文化交流中心-美容美发",
+"shop_img": "",
 "discount": "0.7",
 "trade_type": "1",
 "status": "0",
