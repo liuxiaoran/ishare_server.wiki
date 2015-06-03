@@ -20,3 +20,25 @@ description|请求描述
     "message": "success"
 }
 ```
+
+
+#### 用户获取附近的借卡请求 card/Request_Card_C/get POST
+
+参数名称|备注
+---|---
+user_longitude|用户位置经度
+user_latitude|用户位置纬度
+page_num|页码
+page_size|每页大小
+
+```json
+{
+    "status": 0,
+    "message": "success",
+    "data": 
+    [
+        {
+        }
+    ]
+}
+```
