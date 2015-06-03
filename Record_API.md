@@ -1,4 +1,4 @@
-### record/Record_C/add (添加借卡记录)
+### record/Record_C/add POST(添加借卡记录)
 参数|定义
 ---|---
 borrow_id|借主的id
@@ -12,7 +12,7 @@ card_id|卡的id
 }
 ```
 
-### record/Record_C/update(更新借卡记录)
+### record/Record_C/update POST(更新借卡记录)
 参数|定义
 ---|---
 id|借卡记录的id
@@ -25,7 +25,7 @@ status|借卡记录的状态 (1=申请借卡, 2=取消申请, 3=未归还(确认
 }
 ```
 
-### record/Record_C/get(获取借卡记录)
+### record/Record_C/get POST(获取借卡记录)
 参数|定义
 ---|---
 borrow_id|借主的id
