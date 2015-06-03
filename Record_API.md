@@ -53,9 +53,9 @@ page_num|每页的个数
 "lend_id": "18811791727",
 "lend_name":"李四",
 "lend_avatar":null,
-"lend_distance": 0.455931831916
+"lend_distance": 0.455931831916,
 "avatar": null,
-"shop_distance": 1.20453200946,
+"shop_distance": 1.20453200946
 }
 ]
 }
