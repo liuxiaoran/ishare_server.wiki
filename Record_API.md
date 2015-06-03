@@ -42,62 +42,11 @@ page_num|每页的个数
 "message": "success",
 "data": [
 {
-"id": "2",
-"shop_name": "元泽美发",
-"discount": "0.9",
-"trade_type": "1",
-"status": "1",
-"borrow_id": "18811791727",
-"lend_id": "18811791727",
-"avatar": "avatar_test",
-"shop_distance": 0.308371296578,
-"owner_distance": 0.0689096412306
-},
-{
 "id": "1",
 "shop_name": "唯实国际文化交流中心-美容美发",
 "discount": "0.7",
 "trade_type": "1",
 "status": "0",
-"borrow_id": "13141467427",
-"lend_id": "18811791727",
-"avatar": null,
-"shop_distance": 1.20453200946,
-"owner_distance": 0.455931831916
-},
-{
-"id": "3",
-"shop_name": "唯实国际文化交流中心-美容美发",
-"discount": "0.7",
-"trade_type": "1",
-"status": "1",
-"borrow_id": "13141467427",
-"borrow_name": "张三"
-"borrow_avatar": null,
-"lend_id": "18811791727",
-"lend_name": "李四"
-"lend_avatar": null;
-"lend_distance": 0.455931831916
-"shop_distance": 1.20453200946,
-},
-{
-"id": "4",
-"shop_name": "唯实国际文化交流中心-美容美发",
-"discount": "0.7",
-"trade_type": "1",
-"status": "5",
-"borrow_id": "13141467427",
-"lend_id": "18811791727",
-"avatar": null,
-"shop_distance": 1.20453200946,
-"owner_distance": 0.455931831916
-},
-{
-"id": "5",
-"shop_name": "唯实国际文化交流中心-美容美发",
-"discount": "0.7",
-"trade_type": "1",
-"status": "1",
 "borrow_id": "13141467427",
 "lend_id": "18811791727",
 "avatar": null,
