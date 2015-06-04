@@ -81,3 +81,16 @@ description|请求描述
     "message": "success"
 }
 ```
+
+#### 删除用户借卡请求   card/Request_Card_C/delete POST
+
+参数名称|备注
+---|---
+id|借卡请求的id
+
+```json
+{
+    "status": 0,
+    "message": "success"
+}
+```
