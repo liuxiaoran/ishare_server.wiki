@@ -38,6 +38,20 @@ page_size|每页大小
     "data": 
     [
         {
+"shop_name": "东方名剪(知春路店)",
+"shop_location": "知春路17-11",
+"shop_longitude": "116.349234",
+"shop_latitude": "39.9832343",
+"time": "2015-06-03 14:31:37",
+"discount": "6.5",
+"ware_type": "1",
+"trade_type": "1",
+"description": "",
+"user_location": null,
+"nickname": "杨俊林",
+"avatar": "http:\/\/wx.qlogo.cn\/mmopen\/nua0lvd6eyoYGRUZWdomqvVFGT7Td3egD8HH4SlFiab7EJyYm9Om4h2163UicVdrEcwItHuc7yXPsDWWhN6fGZ5D3vQ3vaIjrU\/0",
+"gender": "男",
+"distance": 1.7
         }
     ]
 }
