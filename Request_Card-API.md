@@ -42,7 +42,7 @@ page_size|每页大小
 "shop_location": "知春路17-11",
 "shop_longitude": "116.349234",
 "shop_latitude": "39.9832343",
-"time": "2015-06-03 14:31:37",
+"publish_time": "2015-06-03 14:31:37",
 "discount": "6.5",
 "ware_type": "1",
 "trade_type": "1",
