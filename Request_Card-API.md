@@ -38,6 +38,7 @@ page_size|每页大小
     "data": 
     [
         {
+"id": "",
 "shop_name": "东方名剪(知春路店)",
 "shop_location": "知春路17-11",
 "shop_longitude": "116.349234",
