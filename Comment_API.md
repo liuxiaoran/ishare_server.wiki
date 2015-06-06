@@ -63,6 +63,8 @@ page_size|int|页面的大小, 默认值为10
             "id": "1",
             "card_id": "48",
             "nickname": "杨俊林",
+            "gender": "男",
+            "avatar": "",
             "comment": "这个卡很不错",
             "rating": "3.5",
             "time": "2015-05-30 19:27:13",
