@@ -3,7 +3,8 @@
 ---|---
 borrow_id|借主的id
 lend_id|卡主的id
-card_id|卡的id
+card_id|卡的id, 若从分享中借卡，则为share_items的id，若从求卡中借卡，则为request_card的id
+type|订单的类型, 1表示从分享中借卡，2表示从求卡中借卡
 
 ```json
 {
