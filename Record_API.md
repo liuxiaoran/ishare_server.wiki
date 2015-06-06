@@ -11,6 +11,11 @@ type|订单的类型, 1表示从分享中借卡，2表示从求卡中借卡
     "status": 0,
     "message": "success",
 }
+
+{
+    "status": 1,
+    "message": "borrow_id不能与lend_id相同",
+}
 ```
 
 ### record/Record_C/update POST(更新借卡记录)
