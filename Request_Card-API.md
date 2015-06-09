@@ -52,7 +52,8 @@ page_size|每页大小
 "nickname": "杨俊林",
 "avatar": "http:\/\/wx.qlogo.cn\/mmopen\/nua0lvd6eyoYGRUZWdomqvVFGT7Td3egD8HH4SlFiab7EJyYm9Om4h2163UicVdrEcwItHuc7yXPsDWWhN6fGZ5D3vQ3vaIjrU\/0",
 "gender": "男",
-"distance": 1.7
+"owner_distance": 1.7,
+"shop_distance": 1.7,
         }
     ]
 }
