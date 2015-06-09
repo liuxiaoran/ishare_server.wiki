@@ -7,7 +7,7 @@ shop_longitude|店的经度
 shop_latitude|店的纬度   
 ware_type|卡的类型（0:充值卡,1：会员卡）
 discount|折扣
-trade_type|行业类型（0:美容,1:美发,2:美甲,3:亲子,4:全部，5：其他）
+trade_type|行业类型（0：全部, 1:美容,2 :美发,3 :美甲,4 :亲子, 5：其他）
 shop_location|商店位置
 owner_available|持卡者有空时间地点
 description|卡的描述
