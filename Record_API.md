@@ -109,3 +109,46 @@ id|记录的id
 }
 }
 ```
+
+#### /record/Record_C/is_exist   POST
+参数|定义
+---|---
+card_id|request_card的id或share_items的id
+borrow_id|借方的open_id
+lend_id|卡主的open_id
+
+返回结果
+```json
+{
+    "status": 0,
+    "message": "success",
+    "data": [
+     {
+"id": "144",
+"borrow_id": "oyIsQt204g4Y9IkBrq3WMRP8juUs",
+"lend_id": "oyIsQt_qe34G6HvKRLzoq6fTE-dE",
+"status": "2",
+"t_apply": "2015-06-06 10:28:50",
+"t_cancel": null,
+"t_agree": null,
+"t_return": null,
+"t_pay": null,
+"t_ver_pay": null,
+"shop_name": "东方名剪(沙河店)",
+"ware_type": "1",
+"trade_type": "1",
+"discount": "6.5",
+"borrow_name": "杨俊林",
+"borrow_avatar": "http:\/\/wx.qlogo.cn\/mmopen\/nua0lvd6eyoYGRUZWdomqvVFGT7Td3egD8HH4SlFiab7EJyYm9Om4h2163UicVdrEcwItHuc7yXPsDWWhN6fGZ5D3vQ3vaIjrU\/0",
+"lend_name": "刘笑然",
+"lend_avatar": "http:\/\/7xixyl.com1.z0.glb.clouddn.com\/oyIsQt_qe34G6HvKRLzoq6fTE-dEavatar1433561730766"
+}
+    ]
+}
+
+
+{
+    "status": 1,
+    "message": "no such record",
+}
+```
