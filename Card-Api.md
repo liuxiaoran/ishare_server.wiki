@@ -19,7 +19,7 @@ share_type|可见人群（0:一度好友，1:二度好友，2:所有人）
   "owner_available":[
                      {
                         "location":**,
-                        "time":**,
+                        "time":"10:30-11:7",
                         "longitude":**,
                         "latitude":**,
                         "name":"zhangsan"
