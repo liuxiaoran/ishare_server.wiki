@@ -12,7 +12,6 @@ shop_location|商店位置
 owner_available|持卡者有空时间地点
 description|卡的描述
 img|图片在七牛的链接
-share_type|可见人群（0:一度好友，1:二度好友，2:所有人）
 ```
 {
   "img":["http://img.tupian.com","http://img.tuxiang.com"],
