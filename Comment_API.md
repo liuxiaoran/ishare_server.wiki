@@ -1,4 +1,4 @@
-#### 用户发表评论 /user/Comment_C POST
+#### 用户发表评论 /comment/Add_Comment_C POST
 参数名称|数据类型|备注
 ---|---|---
 card_id|int|评论的卡的id
@@ -14,7 +14,7 @@ rating|float|用户评分, 0-5的一位小数, 如3.5，4.5
 }
 ```
 
-#### 用户更新评论 /user/Comment_C/update POST
+#### 用户更新评论 /comment/Update_Comment_C POST
 (可只传递需要更新的字段)
 
 参数名称|数据类型|备注
@@ -31,7 +31,7 @@ rating|float|用户评分, 0-5的一位小数, 如3.5，4.5
 }
 ```
 
-#### 用户删除评论 /user/Comment_C/delete POST
+#### 用户删除评论 /comment/Delete_Comment_C POST
 
 参数名称|数据类型|备注
 ---|---|---
@@ -45,7 +45,7 @@ id|int|该条评论的id
 }
 ```
 
-#### 获取该卡片的用户评价信息  /user/Comment_C/get POST
+#### 获取该卡片的用户评价信息  /comment/Delete_Comment_C POST
 参数名称|数据类型|备注
 ---|---|---
 card_id|int|卡的id
