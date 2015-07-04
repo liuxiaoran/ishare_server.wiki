@@ -100,5 +100,20 @@ phone|手机号
 }
 ```
 
+### user/Update_Credit_C `POST`
+参数|定义
+---|---
+real_name|真实姓名（可选）
+per_photo|个人照片（可选）
+ID|身份证号（可选）
+work_unit|工作单位（可选）
+work_card|工号（可选）
 
+响应：
+```json
+{
+    "status": 0,   
+    "message": "success",
+}
+```
 
