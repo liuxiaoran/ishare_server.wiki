@@ -108,7 +108,7 @@ per_photo|个人照片（可选）
 idCard1|身份证照片1（可选）
 idCard2|身份证照片2 （可选）
 work_unit|工作单位（可选）
-work_card|工号（可选）
+work_card|工牌（可选）
 
 响应：
 ```json
