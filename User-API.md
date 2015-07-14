@@ -14,7 +14,13 @@ phone_type|手机类型（1=安卓，0=ios）
                  "phone":"12345667890",
                  "nickname":"**",
                  "avatar":"1s43rdf5t4",
-                 "gender":"男"
+                 "gender":"男",
+                 "real_name":"(if has)",
+                 "per_photo":"(if has),
+                 "idCard1":"(if has)",
+                 "idCard2":"(if has)",
+                 "work_unit":"(if has)",
+                 "work_card":"(if has)"
            }
 }
 ```
