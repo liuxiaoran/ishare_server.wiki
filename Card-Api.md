@@ -286,3 +286,23 @@ card_ids|删除id的json数组
   "message":"success",
 }
 ```
+
+### card/Update_Card_C `POST`
+参数|定义
+---|---
+owner|open_id
+shop_name|店的名称
+shop_location|店的位置
+ware_type|卡的类型
+discount|折扣
+trade_type|店的类型
+img|图片在七牛的链接
+description|卡的描述
+
+返回结果
+```json
+{
+  "status":0,
+  "message":"success",
+}
+```
