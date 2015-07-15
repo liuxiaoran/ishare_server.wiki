@@ -273,3 +273,16 @@ page_size|每页的个数
          ]
 }
 ```
+
+### card/Delete_Card_C `POST`
+参数|定义
+---|---
+card_ids|删除id的json数组
+
+返回结果
+```json
+{
+  "status":0,
+  "message":"success",
+}
+```
