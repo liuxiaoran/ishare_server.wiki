@@ -45,7 +45,7 @@ id|int|该条评论的id
 }
 ```
 
-#### 获取该卡片的用户评价信息  /comment/Delete_Comment_C POST
+#### 获取该卡片的用户评价信息  /comment/Get_Comment_C POST
 参数名称|数据类型|备注
 ---|---|---
 card_id|int|卡的id
