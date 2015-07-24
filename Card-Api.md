@@ -38,7 +38,7 @@ img|图片在七牛的链接
 ### card/Query_Card_Sort_Composite_C `GET`
 参数|定义
 ---|---
-keyword|查找内容
+keyword|行业类型
 longitude|经度
 latitude|纬度
 page_num|页数
