@@ -277,6 +277,7 @@ page_size|每页的个数
 
 ### *card/Delete_Card_C `POST`
 这个接口因为前后端理解不统一，需要修改，记得提醒笑然
+
 参数|定义
 ---|---
 card_ids|删除id的json数组
