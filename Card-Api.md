@@ -78,8 +78,7 @@ page_size|每页显示个数
 ### card/Query_Card_Sort_Distance_C`GET`
 参数|定义
 ---|---
-keyword|查找内容
-trade_type|商业类型,(0:所有的)
+trade_type|商业类型（0:所有的）
 longitude|经度
 latitude|纬度
 page_num|页数
