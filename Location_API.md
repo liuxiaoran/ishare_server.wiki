@@ -1,4 +1,4 @@
-### collection/Add_Location_C`POST`
+### location/Add_Location_C`POST`
 参数|定义
 ---|---
 longitude|经度
@@ -12,7 +12,7 @@ location|地址
     "message": "success"
 }
 ```
-### collection/Delete_Location_C `POST`
+### location/Delete_Location_C `POST`
 参数|定义
 ---|---
 id|要删除地址的id
@@ -24,7 +24,7 @@ id|要删除地址的id
   "message":"success",
 }
 ```
-### collection/Get_Location_C `POST`
+### location/Get_Location_C `POST`
 返回结果
 ```json
 {
@@ -43,7 +43,7 @@ id|要删除地址的id
 }
 ```
 
-### collection/Update_Location_C `POST`
+### location/Update_Location_C `POST`
 参数|定义
 ---|---
 id|地址的id
