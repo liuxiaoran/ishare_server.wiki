@@ -3,10 +3,10 @@
 ---|---
 owner|openid
 shop_name|店的名称
-ware_type|卡的类型（0:充值卡,1：会员卡）
+ware_type|卡的类型（0:充值卡,1:会员卡）
 discount|折扣
 service_charge|服务费
-trade_type|行业类型（0：全部, 1:美容,2 :美发,3 :美甲,4 :亲子, 5：其他）
+trade_type|行业类型（0:全部,1:美容,2:美发,3:美甲,4:亲子,5:其他）
 shop_location|商店位置
 shop_longitude|店的经度
 shop_latitude|店的纬度   
@@ -79,7 +79,7 @@ page_size|每页显示个数
 参数|定义
 ---|---
 keyword|查找内容
-trade_type|商业类型,(-1:所有的)
+trade_type|商业类型,(0:所有的)
 longitude|经度
 latitude|纬度
 page_num|页数
@@ -128,8 +128,7 @@ page_size|每页显示个数
 ### card/Query_Card_Sort_Discount_C`GET`
 参数|定义
 ---|---
-keyword|查找内容
-trade_type|商业类型
+trade_type|行业类型
 longitude|经度
 latitude|纬度
 page_num|页数
