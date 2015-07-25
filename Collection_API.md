@@ -10,7 +10,7 @@ card_id|卡的id
     "status": 0,   
     "message": "success"
     "data":"[
-           id:8
+           id(收藏条目的id):8
            ]"
 }
 ```
