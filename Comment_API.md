@@ -36,6 +36,8 @@ rating|float|用户评分, 0-5的一位小数, 如3.5，4.5
 参数名称|数据类型|备注
 ---|---|---
 id|int|该条评论的id
+card_id|int|卡的id
+rating|float|该条评论的评分
 
 返回值
 ```json
@@ -49,8 +51,8 @@ id|int|该条评论的id
 参数名称|数据类型|备注
 ---|---|---
 card_id|int|卡的id
-page_num|int|页码, 默认值为1
-page_size|int|页面的大小, 默认值为10
+page_num|int|页码
+page_size|int|页面的大小
 
 返回值
 ```json
@@ -62,12 +64,12 @@ page_size|int|页面的大小, 默认值为10
         {
             "id": "1",
             "card_id": "48",
-            "nickname": "杨俊林",
-            "gender": "男",
-            "avatar": "",
             "comment": "这个卡很不错",
             "rating": "3.5",
             "time": "2015-05-30 19:27:13",
+            "nickname": "杨俊林",
+            "avatar": "http://wx.qlogo.cn/mmopen/nua0lvd6eyoYGRUZWdomqvVFGT7Td3egD8HH4SlFiab7EJyYm9Om4h2163UicVdrEcwItHuc7yXPsDWWhN6fGZ5D3vQ3vaIjrU/0",
+            "gender": "男",
         },
     ]
 }
