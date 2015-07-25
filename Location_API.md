@@ -4,7 +4,6 @@
 longitude|经度
 latitude|纬度
 location|地址
-time|取卡时间
 
 返回结果:
 ```json
@@ -47,10 +46,11 @@ id|要删除地址的id
 ### collection/Update_Location_C `POST`
 参数|定义
 ---|---
+id|地址的id
 longitude|经度
 latitude|纬度
 location|地址
-time|取卡时间
+
 
 返回结果
 ```json
@@ -58,3 +58,4 @@ time|取卡时间
   "status": 0,
   "message":"success",
 }
+
