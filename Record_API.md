@@ -19,7 +19,7 @@ type|订单的类型, 1表示从分享中借卡，2表示从求卡中借卡
 }
 ```
 
-### record/Record_C/update POST(更新借卡记录)
+### record/Update_Record_C POST(更新借卡记录)
 参数|定义
 ---|---
 id|借卡记录的id
@@ -32,7 +32,7 @@ status|借卡记录的状态 (2=同意借卡(已借卡), 3=已还卡, 4付款, 5
 }
 ```
 
-### record/Record_C/get POST(获取借卡记录)
+### record/Get_Record_C POST(获取借卡记录)
 参数|定义
 ---|---
 borrow_id|借主的id
@@ -75,7 +75,7 @@ page_num|每页的个数
 ```
 
 
-#### /record/Record_C/get_by_id   POST
+### *record/Record_C/get_by_id   POST
 参数|定义
 ---|---
 id|记录的id
