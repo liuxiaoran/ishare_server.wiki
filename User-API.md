@@ -1,4 +1,6 @@
-### user/Login_C `POST`
+### ＊user/Login_C `POST`
+这个接口的返回值需要app解耦
+
 参数|定义
 ---|---
 openid|wechat id
