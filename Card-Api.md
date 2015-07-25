@@ -78,7 +78,7 @@ page_size|每页显示个数
 ### card/Query_Card_Sort_Distance_C`GET`
 参数|定义
 ---|---
-trade_type|商业类型（0:所有的）
+trade_type|行业类型（0:所有的）
 longitude|经度
 latitude|纬度
 page_num|页数
@@ -149,29 +149,18 @@ page_size|每页显示个数
 ### card/Update_Card_C`POST`
 参数|定义
 ---|---
-owner|持卡者手机号
+id|card_id
+owner|持卡者openid
 shop_name|店的名称
 shop_longitude|店的经度
 shop_latitude|店的纬度
 ware_type|卡的类型（0:充值卡,1：会员卡）
 discount|折扣
-trade_type|行业类型（0:美容,1:美发,2:美甲,3:电影,4:亲子,5:其他）
-shop_location|商店位置
-owner_available|持卡者有空时间地点
+service_charge|服务费
+trade_type|行业类型（1:美容,2:美发,3:美甲,4:亲子,5:其他）
+shop_location|商店位置文字描述
 description|卡的描述
 img|图片在七牛的链接
-```
-{
-  "owner_available":[
-                       {
-                          "location":**,
-                          "time":**,
-                          "longitude":**,
-                          "latitude":**
-                       },
-                    ]
-}
-```
 
 返回结果:
 ```json
