@@ -170,49 +170,6 @@ img|图片在七牛的链接
 }
 ```
 
-### card/Query_By_Phone_C `GET`
-参数|定义
----|---
-phone|持卡者手机号
-page_num|页数
-page_size|每页的个数
-
-返回结果
-```json
-{
-  "status":1,
-  "message":"***",
-  "data":[
-                      {
-                        "id":123123,
-                        "owner_name":"nickname",
-                        "owner_avatar":"http://qiniu.avatar.com",
-                        "owner_id(卡主的id)":"1314145",
-                        "card_status":"未借出",
-                        "shop_name":"**",
-                        "ware_type":1,
-                        "discount":0.8,
-                        "trade_type":1,
-                        "shop_location(商店位置)":"**",
-                        "shop_longitude(商店经度)":135.7555,
-                        "shop_latitude(商店纬度)":135.7555,
-                        "shop_latitude(商店距离)":24.6,
-                        "shop_distance":123.3,
-                        "description":"**",
-                        "img":["http://img.tupian.com","http://img.tupian2.com"],
-                        "publish_time(发卡时间)":"2014-02-10 12:23:10",
-                        "owner_longitude(卡主经度)":123.122,
-                        "owner_latitude(卡主纬度)":33.2444,
-                        "available_addr(卡主空闲位置)":"**",
-                        "available_time(卡主空闲时间)":"**",
-                        "owner_distance(距离)":12.54,
-                        "rating_average": 2.5,(0-5之间)
-                        "rating_num": 0,
-                        "lend_count":8
-                     },
-         ]
-}
-```
 
 ### card/Query_Card_I_Share `POST`
 参数|定义
@@ -253,32 +210,11 @@ page_size|每页的个数
 ```
 
 
-### *card/Delete_Card_C `POST`
-这个接口因为前后端理解不统一，需要修改，记得提醒笑然
+### card/Delete_Card_C `GET`
 
 参数|定义
 ---|---
-card_ids|删除id的json数组
-
-返回结果
-```json
-{
-  "status":0,
-  "message":"success",
-}
-```
-
-### card/Update_Card_C `POST`
-参数|定义
----|---
-owner|open_id
-shop_name|店的名称
-shop_location|店的位置
-ware_type|卡的类型
-discount|折扣
-trade_type|店的类型
-img|图片在七牛的链接
-description|卡的描述
+card_id|需要删除的卡的id
 
 返回结果
 ```json
