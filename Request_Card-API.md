@@ -1,17 +1,17 @@
-#### 用户发布求卡请求 card/Request_Card_C POST
+#### 用户发布求卡请求 request/Add_Request_Card_C POST
 
 参数名称|备注
 ---|---
+open_id|用户openid
 shop_name|商店名称
 shop_location|商店位置
 shop_longitude|商店经度
 shop_latitude|商店纬度
-user_location|用户求卡位置
-user_longitude|用户位置经度
-user_latitude|用户位置纬度
-open_id|请求借卡用户的open_id
-trade_type|请求卡的类型
+discount|折扣
+ware_type|卡的类型
+trade_type|行业类型
 description|请求描述
+location_id|地址id
 
 ```json
 {
@@ -21,7 +21,7 @@ description|请求描述
 ```
 
 
-#### 用户获取附近的借卡请求 card/Request_Card_C/get POST
+#### 用户获取附近的借卡请求 request/Get_Request_Card_C POST
 
 参数名称|备注
 ---|---
@@ -37,21 +37,23 @@ page_size|每页大小
     "data": 
     [
         {
-"id": "",
+"id": 1,
 "shop_name": "东方名剪(知春路店)",
 "shop_location": "知春路17-11",
-"shop_longitude": "116.349234",
-"shop_latitude": "39.9832343",
+"shop_longitude": 116.349234,
+"shop_latitude": 39.9832343,
 "publish_time": "2015-06-03 14:31:37",
-"discount": "6.5",
-"ware_type": "1",
-"trade_type": "1",
-"description": "",
-"user_location": null,
+"discount": 6.5,
+"ware_type": 1,
+"trade_type": 1,
+"description": "求一张理发卡",
+"longitude": 116.348897,
+"latitude": 39.983271,
+"location": "海淀区知春路29号7-1号",
 "nickname": "杨俊林",
 "avatar": "http:\/\/wx.qlogo.cn\/mmopen\/nua0lvd6eyoYGRUZWdomqvVFGT7Td3egD8HH4SlFiab7EJyYm9Om4h2163UicVdrEcwItHuc7yXPsDWWhN6fGZ5D3vQ3vaIjrU\/0",
 "gender": "男",
-"owner_distance": 1.7,
+"distance": 0.00000011491589000140612,
 "shop_distance": 1.7,
         }
     ]
@@ -59,7 +61,7 @@ page_size|每页大小
 ```
 
 
-#### 用户更新借卡请求(可以只传递需要更新的字段) card/Request_Card_C/update POST
+#### 用户更新借卡请求(可以只传递需要更新的字段) request/Update_Request_Card_C POST
 
 参数名称|备注
 ---|---
@@ -82,7 +84,7 @@ description|请求描述
 }
 ```
 
-#### 删除用户借卡请求   card/Request_Card_C/delete POST
+#### 删除用户借卡请求   request/Delete_Request_Card_C POST
 
 参数名称|备注
 ---|---
