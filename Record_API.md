@@ -1,4 +1,4 @@
-### record/Record_C/add POST(添加借卡记录)
+### record/Add_Record_C POST(添加借卡记录)
 参数|定义
 ---|---
 borrow_id|借主的id
