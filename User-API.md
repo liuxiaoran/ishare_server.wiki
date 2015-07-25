@@ -57,30 +57,6 @@ gender|性别
     "message": "success"
 }
 ```
-### contact/Update_Contact_C `POST`
-此方法body部分为JSON字符串
-
-例子
-```
-{
-    "host_phone": "here is user phone",
-    "contacts": [{
-        "name": "路人甲",
-        "phone": "15512345678"
-    }, {
-        "name": "路人乙",
-        "phone": "15587654321"
-    }]
-}
-```
-
-响应：
-```json
-{
-    "status": 0,   
-    "message": "success",
-}
-```
 
 
 
