@@ -35,8 +35,6 @@ phone_type|手机类型（1=安卓，0=ios）
     "status": 0,   
     "message": "success",
     "data":{
-                 "open_id":"asd4562",
-                 "phone":"12345667890",
                  "nickname":"**",
                  "avatar":"1s43rdf5t4",
                  "gender":1
@@ -84,29 +82,7 @@ gender|性别
 }
 ```
 
-### /FriendContacts `GET`
-参数|定义
----|---
-phone|手机号
 
-响应：
-```json
-{
-   "friends": [{"name":"mary","phone":"1314146747"}]
-}
-```
-
-### /InviteFriendContacts `GET`
-参数|定义
----|---
-phone|手机号
-   
-响应：
-```json
-{
-  "friends": [{"name":"mary","phone":"1314146747"}]
-}
-```
 
 ### user/Update_Credit_C `POST`
 参数|定义
