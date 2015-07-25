@@ -23,7 +23,7 @@ card_id|卡的id
 ### collection/Delete_Collection_C `POST`
 参数|定义
 ---|---
-collection_id|要删除收藏的id的数组（json格式）
+collection_id|要删除收藏的id
 
 返回结果
 ```json
