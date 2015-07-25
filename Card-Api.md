@@ -3,27 +3,18 @@
 ---|---
 owner|openid
 shop_name|店的名称
-shop_longitude|店的经度
-shop_latitude|店的纬度   
 ware_type|卡的类型（0:充值卡,1：会员卡）
 discount|折扣
+service_charge|服务费
 trade_type|行业类型（0：全部, 1:美容,2 :美发,3 :美甲,4 :亲子, 5：其他）
 shop_location|商店位置
-owner_available|持卡者有空时间地点
+shop_longitude|店的经度
+shop_latitude|店的纬度   
 description|卡的描述
 img|图片在七牛的链接
 ```
 {
-  "img":["http://img.tupian.com","http://img.tuxiang.com"],
-  "owner_available":[
-                     {
-                        "location":**,
-                        "time":"10:30-11:7",
-                        "longitude":**,
-                        "latitude":**,
-                     },
-
-                  ]
+  "img":["http://img.tupian.com","http://img.tuxiang.com"]
 }
 ```
 
@@ -38,17 +29,17 @@ img|图片在七牛的链接
 ### card/Query_Card_Sort_Composite_C `GET`
 参数|定义
 ---|---
-keyword|行业类型
-longitude|经度
-latitude|纬度
+trade_type|行业类型
+longitude|用户经度
+latitude|用户纬度
 page_num|页数
 page_size|每页显示个数
 
 返回结果
 ```json
 {
-  "status": 1,
-  "message":"**",
+  "status": 0,
+  "message":"success",
   "data":[
                      {
                         "card_id":123123,
