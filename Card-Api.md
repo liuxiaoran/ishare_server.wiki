@@ -12,6 +12,7 @@ shop_longitude|店的经度
 shop_latitude|店的纬度   
 description|卡的描述
 img|图片在七牛的链接
+location_id|发卡人的地址id
 ```
 {
   "img":["http://img.tupian.com","http://img.tuxiang.com"]
