@@ -13,7 +13,6 @@ location|地址
     "data": {
                 "id": 1
            }
-    }
 }
 ```
 ### location/Delete_Location_C `POST`
