@@ -12,7 +12,7 @@ location|地址
     "message": "success"
     "data": {
                 "id": 1
-           }
+            }
 }
 ```
 ### location/Delete_Location_C `POST`
