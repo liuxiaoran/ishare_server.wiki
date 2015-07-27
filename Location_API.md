@@ -9,7 +9,7 @@ location|地址
 ```json
 {
     "status": 0,   
-    "message": "success"
+    "message": "success",
     "data": {
                 "id": 1
             }
