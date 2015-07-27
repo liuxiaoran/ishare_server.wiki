@@ -10,9 +10,8 @@ location|地址
 {
     "status": 0,   
     "message": "success",
-    "data": {
-                "id": 1
-            }
+    "id": 1
+            
 }
 ```
 ### location/Delete_Location_C `POST`
