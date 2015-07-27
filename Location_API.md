@@ -33,11 +33,9 @@ id|要删除地址的id
   "data":[
              {
                 "id": 1,
-                "open_id": "oyIsQtxPMgr1WyeIEGxUlg_TZYhc",
                 "latitude": "39.980353",
                 "longitude": "116.345338",
                 "location": "盈都大厦",
-                "time": "9:00-18:00"
              },
          ]
 }
