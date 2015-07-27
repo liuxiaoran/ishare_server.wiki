@@ -10,11 +10,9 @@ location|地址
 {
     "status": 0,   
     "message": "success"
-    "data":[
-             {
+    "data":{
                 "id": 1
-             }
-         ]
+           }
     }
 }
 ```
