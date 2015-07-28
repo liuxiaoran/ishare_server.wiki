@@ -11,7 +11,8 @@ discount|折扣
 ware_type|卡的类型
 trade_type|行业类型
 description|请求描述
-location_id|地址id
+user_longitude|发请求时的经度
+user_latitude|发请求时的纬度
 
 ```json
 {
