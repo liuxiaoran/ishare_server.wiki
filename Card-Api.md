@@ -147,6 +147,78 @@ page_size|每页显示个数
 
 
 ```
+
+### card/Query_Card_Sort_Distance_C`GET`
+参数|定义
+---|---
+trade_type|行业类型（0:所有的）
+longitude|经度
+latitude|纬度
+page_num|页数
+page_size|每页显示个数
+
+返回结果
+```json
+{
+  "status": 1,
+  "message":"**",
+  "data":[
+                     {
+                        "card_id":123123,
+                        "owner_name":"nickname",
+                        "owner_avatar":"http://qiniu.avatar.com",
+                        "owner_id(卡主的id)":"1314145",
+                        "gender":"男",
+                        "card_status":"未借出",
+                        "shop_name":"**",
+                        "ware_type":1,
+                        "discount":0.8,
+                        "trade_type":1,
+                        "shop_location(商店位置)":"**",
+                        "shop_longitude(商店经度)":135.7555,
+                        "shop_latitude(商店纬度)":135.7555,
+                        "shop_latitude(商店距离)":24.6,
+                        "shop_distance":123.3,
+                        "description":"**",
+                        "img":["http://img.tupian.com","http://img.tupian2.com"],
+                        "publish_time(发卡时间)":"2014-02-10 12:23:10",
+                        "owner_longitude(卡主经度)":123.1222,
+                        "owner_latitude(卡主纬度)":33.2444,
+                        "available_addr(卡主空闲位置)":"**",
+                        "available_time(卡主空闲时间)":"**",
+                        "owner_distance(距离)":12.54,
+                        "rating_average": 2.5,(0-5之间)
+                        "rating_num": 0,
+                        "lend_count":8
+                     },
+
+
+         ]
+}
+
+```
+### card/Search_Card_C `GET`
+参数|定义
+---|---
+keyword|关键字
+longitude|经度
+latitude|纬度
+page_num|页数
+page_size|每页显示个数
+
+返回结果
+```json
+{
+  "status": 1,
+  "message":"**",
+  "data":[
+                    同上
+
+         ]
+}
+
+
+```
 ### card/Update_Card_C`POST`
 参数|定义
 ---|---
