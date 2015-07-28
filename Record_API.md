@@ -1,4 +1,4 @@
-### record/Get_Record_C POST(获取借卡记录)
+### *record/Get_Record_C POST(获取借卡记录)
 参数|定义
 ---|---
 borrow_id|借主的id
@@ -11,33 +11,34 @@ page_num|每页的个数
 
 ```json
 {
-"status": 0,
-"message": "success",
-"data": [
-{
-"id": "1",
-"shop_name": "唯实国际文化交流中心-美容美发",
-"shop_img": "",
-"discount": "0.7",
-"trade_type": "1",
-"status": "0",
-"borrow_id": "13141467427",
-"borrow_name": "张三",
-"borrow_avatar": null,
-"lend_id": "18811791727",
-"lend_name":"李四",
-"lend_avatar":null,
-"lend_distance": 0.455931831916,
-"shop_distance": 1.20453200946,
-"t_apply": "2015-05-26 16:54:03",
-"t_agree": "2015-05-26 16:54:03",
-"t_return": "2015-05-26 16:54:03",
-"t_pay": "2015-05-26 16:54:03",
-"t_ver_pay": "2015-05-26 16:54:03",
-"t_cancel": "2015-05-26 16:54:03",
+  "status": 0,
+  "message": "success",
+  "data": [
+                     {
+                        "id": "1",
+                        "shop_name": "唯实国际文化交流中心-美容美发",
+                        "shop_img": "",
+                        "discount": "0.7",
+                        "trade_type": "1",
+                        "status": "0",
+                        "borrow_id": "13141467427",
+                        "borrow_name": "张三",
+                        "borrow_avatar": null,
+                        "lend_id": "18811791727",
+                        "lend_name":"李四",
+                        "lend_avatar":null,
+                        "lend_distance": 0.455931831916,
+                        "shop_distance": 1.20453200946,
+                        "t_apply": "2015-05-26 16:54:03",
+                        "t_agree": "2015-05-26 16:54:03",
+                        "t_return": "2015-05-26 16:54:03",
+                        "t_pay": "2015-05-26 16:54:03",
+                        "t_ver_pay": "2015-05-26 16:54:03",
+                        "t_cancel": "2015-05-26 16:54:03",
+                     },
+         ]
 }
-]
-}
+
 ```
 
 
