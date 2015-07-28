@@ -3,7 +3,7 @@
 ---|---
 card_id|卡的id
 borrow_id|借主的id
-lend_id|卡主的id (borrow_id 和 lend_id 二选一)
+lend_id|卡主的id
 
 ```json
 {
