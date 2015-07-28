@@ -61,14 +61,11 @@ to_id|待柯展更新
 }
 ```
 
-### *record/Get_Record_C POST(获取借卡记录)
+### *record/Get_Record_List_C POST(获取借卡记录)
 参数|定义
 ---|---
-borrow_id|借主的id
-lend_id|卡主的id (borrow_id 和 lend_id 二选一)
 longitude|用户的经度
 latitude|用户的纬度
-type|借卡记录的类型 (暂时未区分，返回所有类型的借卡记录)
 page_size|页数
 page_num|每页的个数
 
