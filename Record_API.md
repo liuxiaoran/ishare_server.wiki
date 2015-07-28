@@ -52,6 +52,7 @@ lend_id|卡主的id (borrow_id 和 lend_id 二选一)
 ---|---
 id|借卡记录的id
 status|借卡记录的状态 (2=同意借卡(已借卡), 3=已还卡, 4付款, 5确认收款)
+to_id|待柯展更新
 
 ```json
 {
