@@ -1,4 +1,4 @@
-### *record/Get_Record_C POST(获取借卡记录)
+### record/Get_Record_C POST(获取借卡记录)
 参数|定义
 ---|---
 card_id|卡的id
