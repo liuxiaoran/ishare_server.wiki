@@ -62,7 +62,7 @@ page_size|每页大小
 ```
 
 
-#### 用户获取自己发布的请求 request/Get_my_Request_C POST
+#### 用户获取自己发布的请求 request/Get_My_Request_C POST
 
 参数名称|备注
 ---|---
