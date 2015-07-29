@@ -112,7 +112,6 @@ discount|折扣
 ware_type|请求卡的类型
 trade_type|请求卡的行业类型
 description|请求描述
-user_location|用户求卡位置
 user_longitude|用户位置经度
 user_latitude|用户位置纬度
 
