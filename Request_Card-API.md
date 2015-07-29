@@ -39,6 +39,7 @@ page_size|每页大小
     [
         {
 "id": 1,
+"owner": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
 "shop_name": "东方名剪(知春路店)",
 "shop_location": "知春路17-11",
 "shop_longitude": 116.349234,
@@ -50,7 +51,6 @@ page_size|每页大小
 "description": "求一张理发卡",
 "user_longitude": 116.348897,
 "user_latitude": 39.983271,
-"location": "海淀区知春路29号7-1号",
 "nickname": "杨俊林",
 "avatar": "http:\/\/wx.qlogo.cn\/mmopen\/nua0lvd6eyoYGRUZWdomqvVFGT7Td3egD8HH4SlFiab7EJyYm9Om4h2163UicVdrEcwItHuc7yXPsDWWhN6fGZ5D3vQ3vaIjrU\/0",
 "gender": "男",
