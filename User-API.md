@@ -17,12 +17,12 @@ phone_type|手机类型（1=安卓，0=ios）
                  "nickname":"**",
                  "avatar":"1s43rdf5t4",
                  "gender":"男",
-                 "real_name":"(if has)",
-                 "per_photo":"(if has)",
-                 "id_facade":"(if has)",
-                 "id_back":"(if has)",
-                 "work_unit":"(if has)",
-                 "work_card":"(if has)"
+                 "real_name":"",
+                 "per_photo":"",
+                 "id_facade":"",
+                 "id_back":"",
+                 "work_unit":"",
+                 "work_card":""
            }
 }
 ```
@@ -65,8 +65,8 @@ gender|性别
 ---|---
 real_name|真实姓名（可选）
 per_photo|个人照片（可选）
-idCard1|身份证照片1（可选）
-idCard2|身份证照片2 （可选）
+id_facade|身份证照片1（可选）
+id_back|身份证照片2 （可选）
 work_unit|工作单位（可选）
 work_card|工牌（可选）
 
