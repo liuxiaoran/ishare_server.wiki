@@ -234,6 +234,7 @@ trade_type|行业类型（1:美容,2:美发,3:美甲,4:亲子,5:其他）
 shop_location|商店位置文字描述
 description|卡的描述
 img|图片在七牛的链接
+location_id|发卡人的地址id
 
 返回结果:
 ```json
