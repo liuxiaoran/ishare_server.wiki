@@ -52,7 +52,7 @@ page_size|每页显示个数
                         "shop_location(商店位置)":"唯实国际文化交流中心-美容美发",
                         "shop_longitude(商店经度)":135.7555,
                         "shop_latitude(商店纬度)":135.7555,
-                        "shop_distance":130.1
+                        "shop_distance":130.1,
                         "description":"一些描述",
                         "img":["http://img.tupian.com","http://img.tupian2.com"],
                         "publish_time(发卡时间)":"2014-02-10 12:23:10",
@@ -98,7 +98,7 @@ page_size|每页显示个数
                         "shop_location(商店位置)":"唯实国际文化交流中心-美容美发",
                         "shop_longitude(商店经度)":135.7555,
                         "shop_latitude(商店纬度)":135.7555,
-                        "shop_distance":130.1
+                        "shop_distance":130.1,
                         "description":"一些描述",
                         "img":["http://img.tupian.com","http://img.tupian2.com"],
                         "publish_time(发卡时间)":"2014-02-10 12:23:10",
@@ -167,7 +167,7 @@ page_size|每页显示个数
                         "shop_location(商店位置)":"唯实国际文化交流中心-美容美发",
                         "shop_longitude(商店经度)":135.7555,
                         "shop_latitude(商店纬度)":135.7555,
-                        "shop_distance":130.1
+                        "shop_distance":130.1,
                         "description":"一些描述",
                         "img":["http://img.tupian.com","http://img.tupian2.com"],
                         "publish_time(发卡时间)":"2014-02-10 12:23:10",
