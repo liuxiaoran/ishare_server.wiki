@@ -214,6 +214,9 @@ page_size|每页的个数
                         "shop_longitude": 116.257288,
                         "shop_latitude": 39.935744,
                         "location_id": 1,
+                        "owner_location":"*****",
+                        "owner_longitude":111.222,
+                        "owner_latitude":40.11,
                         "description": "太优惠了",
                         "time": "2015-05-21 06:00:00",
                         "img": { 
