@@ -56,8 +56,8 @@ page_size|每页显示个数
                         "description":"一些描述",
                         "img":["http://img.tupian.com","http://img.tupian2.com"],
                         "publish_time(发卡时间)":"2014-02-10 12:23:10",
-                        "nickname":"某用户",
-                        "avatar":"",
+                        "owner_name":"某用户",
+                        "owner_avatar":"",
                         "gender":"男",
                         "rating_average": 2.5,(0-5之间)
                         "rating_num": 0,
@@ -102,8 +102,8 @@ page_size|每页显示个数
                         "description":"一些描述",
                         "img":["http://img.tupian.com","http://img.tupian2.com"],
                         "publish_time(发卡时间)":"2014-02-10 12:23:10",
-                        "nickname":"某用户",
-                        "avatar":"",
+                        "owner_name":"某用户",
+                        "owner_avatar":"",
                         "gender":"男",
                         "rating_average": 2.5,(0-5之间)
                         "rating_num": 0,
