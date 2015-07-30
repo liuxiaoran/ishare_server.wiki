@@ -263,13 +263,14 @@ page_size|每页的个数
                         "shop_name": "审美造型(田村店)",
                         "ware_type": 0,
                         "discount": 7,
+                        "service_charge": 5,
                         "trade_type": 1,
                         "shop_location": "北京市海淀区畅茜园景宜里12-9",
                         "shop_longitude": 116.257288,
                         "shop_latitude": 39.935744,
-                        "owner_available": [{"location":"西土城路25号中国政法大学","time":"null--                                        null","longitude":"116.356767","latitude":"39.97108"}],
+                        "location_id": 1,
                         "description": "太优惠了",
-                        "time": "0000-00-00 00:00:00",
+                        "time": "2015-05-21 06:00:00",
                         "img": { 
                             "http://7xixyl.com1.z0.glb.clouddn.com/oyIsQtxPMgr1WyeIEGxUlg_TZYhccard1435146598897"
                             "http://7xixyl.com1.z0.glb.clouddn.com/oyIsQtxPMgr1WyeIEGxUlg_TZYhccard1435146598913"
