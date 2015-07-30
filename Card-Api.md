@@ -138,56 +138,8 @@ page_size|每页显示个数
 
          ]
 }
-
-
 ```
 
-### card/Query_Card_Sort_Distance_C`GET`
-参数|定义
----|---
-trade_type|行业类型（0:所有的）
-longitude|经度
-latitude|纬度
-page_num|页数
-page_size|每页显示个数
-
-返回结果
-```json
-{
-  "status": 0,
-  "message":"**",
-  "data":[
-                     {
-                        "card_id":123123,
-                        "owner_id(卡主的id)":"oyIsQtxPMgr1WyeIEGxUlg_TZYhc",
-                        "shop_name":"元泽美发",
-                        "ware_type":1,
-                        "discount":8.5,
-                        "trade_type":1,
-                        "shop_location(商店位置)":"唯实国际文化交流中心-美容美发",
-                        "shop_longitude(商店经度)":135.7555,
-                        "shop_latitude(商店纬度)":135.7555,
-                        "shop_distance":130.1,
-                        "description":"一些描述",
-                        "img":["http://img.tupian.com","http://img.tupian2.com"],
-                        "publish_time(发卡时间)":"2014-02-10 12:23:10",
-                        "nickname":"某用户",
-                        "avatar":"",
-                        "gender":"男",
-                        "rating_average": 2.5,(0-5之间)
-                        "rating_num": 0,
-                        "lend_count":8,
-                        "owner_longitude(卡主经度)":123.1222,
-                        "owner_latitude(卡主纬度)":33.2444,
-                        "available_addr":"XX公寓",
-                        "owner_distance(与卡主距离)":0.456,
-                     },
-
-
-         ]
-}
-
-```
 ### card/Search_Card_C `GET`
 参数|定义
 ---|---
