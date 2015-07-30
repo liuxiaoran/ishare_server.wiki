@@ -43,8 +43,8 @@ page_size|每页显示个数
   "message":"success",
   "data":[
                      {
-                        "id":123123,
-                        "owner(卡主的id)":"oyIsQtxPMgr1WyeIEGxUlg_TZYhc",
+                        "card_id":123123,
+                        "owner_id(卡主的id)":"oyIsQtxPMgr1WyeIEGxUlg_TZYhc",
                         "shop_name":"元泽美发",
                         "ware_type":1,
                         "discount":8.5,
@@ -52,18 +52,20 @@ page_size|每页显示个数
                         "shop_location(商店位置)":"唯实国际文化交流中心-美容美发",
                         "shop_longitude(商店经度)":135.7555,
                         "shop_latitude(商店纬度)":135.7555,
+                        "shop_distance":130.1
                         "description":"一些描述",
                         "img":["http://img.tupian.com","http://img.tupian2.com"],
-                        "time(发卡时间)":"2014-02-10 12:23:10",
+                        "publish_time(发卡时间)":"2014-02-10 12:23:10",
                         "nickname":"某用户",
                         "avatar":"",
-                        "gender":"男","rating_average": 2.5,(0-5之间)
+                        "gender":"男",
+                        "rating_average": 2.5,(0-5之间)
                         "rating_num": 0,
                         "lend_count":8,
-                        "longitude(卡主经度)":123.1222,
-                        "latitude(卡主纬度)":33.2444,
-                        "location":"XX公寓",
-                        "distance(与卡主距离)":0.456,
+                        "owner_longitude(卡主经度)":123.1222,
+                        "owner_latitude(卡主纬度)":33.2444,
+                        "available_addr":"XX公寓",
+                        "owner_distance(与卡主距离)":0.456,
                      },
 
          ]
@@ -87,8 +89,8 @@ page_size|每页显示个数
   "message":"**",
   "data":[
                      {
-                        "id":123123,
-                        "owner(卡主的id)":"oyIsQtxPMgr1WyeIEGxUlg_TZYhc",
+                        "card_id":123123,
+                        "owner_id(卡主的id)":"oyIsQtxPMgr1WyeIEGxUlg_TZYhc",
                         "shop_name":"元泽美发",
                         "ware_type":1,
                         "discount":8.5,
@@ -96,18 +98,20 @@ page_size|每页显示个数
                         "shop_location(商店位置)":"唯实国际文化交流中心-美容美发",
                         "shop_longitude(商店经度)":135.7555,
                         "shop_latitude(商店纬度)":135.7555,
+                        "shop_distance":130.1
                         "description":"一些描述",
                         "img":["http://img.tupian.com","http://img.tupian2.com"],
-                        "time(发卡时间)":"2014-02-10 12:23:10",
+                        "publish_time(发卡时间)":"2014-02-10 12:23:10",
                         "nickname":"某用户",
                         "avatar":"",
-                        "gender":"男","rating_average": 2.5,(0-5之间)
+                        "gender":"男",
+                        "rating_average": 2.5,(0-5之间)
                         "rating_num": 0,
                         "lend_count":8,
-                        "longitude(卡主经度)":123.1222,
-                        "latitude(卡主纬度)":33.2444,
-                        "location":"XX公寓",
-                        "distance(与卡主距离)":0.456,
+                        "owner_longitude(卡主经度)":123.1222,
+                        "owner_latitude(卡主纬度)":33.2444,
+                        "available_addr":"XX公寓",
+                        "owner_distance(与卡主距离)":0.456,
                      },
 
 
@@ -154,8 +158,8 @@ page_size|每页显示个数
   "message":"**",
   "data":[
                      {
-                        "id":123123,
-                        "owner(卡主的id)":"oyIsQtxPMgr1WyeIEGxUlg_TZYhc",
+                        "card_id":123123,
+                        "owner_id(卡主的id)":"oyIsQtxPMgr1WyeIEGxUlg_TZYhc",
                         "shop_name":"元泽美发",
                         "ware_type":1,
                         "discount":8.5,
@@ -163,18 +167,20 @@ page_size|每页显示个数
                         "shop_location(商店位置)":"唯实国际文化交流中心-美容美发",
                         "shop_longitude(商店经度)":135.7555,
                         "shop_latitude(商店纬度)":135.7555,
+                        "shop_distance":130.1
                         "description":"一些描述",
                         "img":["http://img.tupian.com","http://img.tupian2.com"],
-                        "time(发卡时间)":"2014-02-10 12:23:10",
+                        "publish_time(发卡时间)":"2014-02-10 12:23:10",
                         "nickname":"某用户",
                         "avatar":"",
-                        "gender":"男","rating_average": 2.5,(0-5之间)
+                        "gender":"男",
+                        "rating_average": 2.5,(0-5之间)
                         "rating_num": 0,
                         "lend_count":8,
-                        "longitude(卡主经度)":123.1222,
-                        "latitude(卡主纬度)":33.2444,
-                        "location":"XX公寓",
-                        "distance(与卡主距离)":0.456,
+                        "owner_longitude(卡主经度)":123.1222,
+                        "owner_latitude(卡主纬度)":33.2444,
+                        "available_addr":"XX公寓",
+                        "owner_distance(与卡主距离)":0.456,
                      },
 
 
