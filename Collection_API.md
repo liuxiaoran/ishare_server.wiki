@@ -45,8 +45,8 @@ page_size|请求的每页的个数
   "message":"success",
   "data":[
               { 
-                 "id": 46,
-                 "owner": "oyIsQtxPMgr1WyeIEGxUlg_TZYhc",
+                 "collection_id": 46,
+                 "owner_id": "oyIsQtxPMgr1WyeIEGxUlg_TZYhc",
                  "shop_name": "元泽美发",
                  "ware_type": 0,
                  "discount": 7.5,
