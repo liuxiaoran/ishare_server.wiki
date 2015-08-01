@@ -53,7 +53,7 @@ page_size|每页大小
 "user_latitude": 39.983271,
 "nickname": "杨俊林",
 "avatar": "http:\/\/wx.qlogo.cn\/mmopen\/nua0lvd6eyoYGRUZWdomqvVFGT7Td3egD8HH4SlFiab7EJyYm9Om4h2163UicVdrEcwItHuc7yXPsDWWhN6fGZ5D3vQ3vaIjrU\/0",
-"gender": "男",
+"requester_gender": "男",
 "distance": 0.00000011491589000140612,
 "shop_distance": 1.7,
         }
@@ -91,7 +91,7 @@ page_size|每页大小
 "location": "海淀区知春路29号7-1号",
 "nickname": "杨俊林",
 "avatar": "http:\/\/wx.qlogo.cn\/mmopen\/nua0lvd6eyoYGRUZWdomqvVFGT7Td3egD8HH4SlFiab7EJyYm9Om4h2163UicVdrEcwItHuc7yXPsDWWhN6fGZ5D3vQ3vaIjrU\/0",
-"requester_gender": "男",
+"gender": "男",
 "distance": 0.00000011491589000140612,
 "shop_distance": 1.7,
         }
