@@ -8,6 +8,8 @@ qiniu_key|文件名
 {
     "status": 0,   
     "message": "success",
+    "data":{
     "token":""
+    }
 }
 ```
