@@ -39,7 +39,7 @@ page_size|每页大小
     [
         {
 "id": 1,
-"owner": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+"owner_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
 "shop_name": "东方名剪(知春路店)",
 "shop_location": "知春路17-11",
 "shop_longitude": 116.349234,
