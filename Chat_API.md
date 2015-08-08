@@ -19,6 +19,17 @@ lend_id|持卡人
     "message": "success"
 }
 ```
+### JPush推送：（发送者的昵称，发送的内容，额外字段），下面是额外字段的定义
+参数|定义
+---|---
+from_gender|发送者的性别
+from_user|发送者的open_id
+from_avatar|发送者的头像
+type|发送的类型
+time|发送的时间
+order_id|发送的订单号
+card_id|发送的卡id
+card_type|发送卡的类型（type=1，card_id是分享卡的id， type=2是card_id是请求卡的id）
 
 ### chat/Query_Chat_C`GET`
 参数|定义
