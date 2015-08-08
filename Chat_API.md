@@ -29,7 +29,7 @@ type|发送的类型
 time|发送的时间
 order_id|发送的订单号
 card_id|发送的卡id
-card_type|发送卡的类型（type=1，card_id是分享卡的id， type=2是card_id是请求卡的id）
+card_type|发送卡的类型（card_type=1，card_id是分享卡的id， card_type=2是card_id是请求卡的id）
 
 ### chat/Query_Chat_C`GET`
 参数|定义
