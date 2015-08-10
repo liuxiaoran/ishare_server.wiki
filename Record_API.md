@@ -41,6 +41,95 @@ order_id|卡的id
 
 ```
 
+### record/Get_Card_Record_C POST(获取借卡记录)
+参数|定义
+---|---
+card_id|卡的id
+borrow_id|借卡用户的id
+lend_id|卡主的id
+
+```json
+{
+  "status": 0,
+  "message": "success",
+  "data": [
+                     {
+                       "id": 210,
+                        "shop_name": "唯实国际文化交流中心-美容美发",
+                        "shop_img": {
+                                              0: "http://7xixyl.com1.z0.glb.clouddn.com/oyIsQt_qe34G6HvKRLzoq6fTE-dEcard1433422164822"
+                                    },
+                        "shop_location": "东城区永定门外大街101号百荣世贸商城1期4楼A区中厅南侧",
+                        "shop_longitude": 119.89324,
+                        "shop_latitude": 38.928734,
+                        "discount": 7,
+                        "trade_type": 3,
+                        "status": 0,
+                        "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                        "borrow_name": "张三",
+                        "borrow_gender": "男",
+                        "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                        "lend_name":"李四",
+                        "lend_avatar":null,
+                        "t_apply": "2015-05-26 16:54:03",
+                        "t_agree": "2015-05-26 16:54:03",
+                        "t_return": "2015-05-26 16:54:03",
+                        "t_pay": "2015-05-26 16:54:03",
+                        "t_ver_pay": "2015-05-26 16:54:03",
+                        "t_cancel": "2015-05-26 16:54:03",
+                        "card_type": 1,
+                        "last_chat": "Hello world!",
+                        "last_chat_time": "2015-05-26 16:54:03",
+                     },
+         ]
+}
+
+```
+
+### record/Get_Request_Record_C POST(获取借卡记录)
+参数|定义
+---|---
+request_id|请求卡的id
+borrow_id|借卡用户的id
+lend_id|卡主的id
+
+```json
+{
+  "status": 0,
+  "message": "success",
+  "data": [
+                     {
+                       "id": 210,
+                        "shop_name": "唯实国际文化交流中心-美容美发",
+                        "shop_img": {
+                                              0: "http://7xixyl.com1.z0.glb.clouddn.com/oyIsQt_qe34G6HvKRLzoq6fTE-dEcard1433422164822"
+                                    },
+                        "shop_location": "东城区永定门外大街101号百荣世贸商城1期4楼A区中厅南侧",
+                        "shop_longitude": 119.89324,
+                        "shop_latitude": 38.928734,
+                        "discount": 7,
+                        "trade_type": 3,
+                        "status": 0,
+                        "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                        "borrow_name": "张三",
+                        "borrow_gender": "男",
+                        "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                        "lend_name":"李四",
+                        "lend_avatar":null,
+                        "t_apply": "2015-05-26 16:54:03",
+                        "t_agree": "2015-05-26 16:54:03",
+                        "t_return": "2015-05-26 16:54:03",
+                        "t_pay": "2015-05-26 16:54:03",
+                        "t_ver_pay": "2015-05-26 16:54:03",
+                        "t_cancel": "2015-05-26 16:54:03",
+                        "card_type": 1,
+                        "last_chat": "Hello world!",
+                        "last_chat_time": "2015-05-26 16:54:03",
+                     },
+         ]
+}
+
+```
 
 ### record/Update_Record_C POST(更新借卡记录)
 参数|定义
