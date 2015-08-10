@@ -1,4 +1,4 @@
-### record/Get_Order_Detail_C POST(获取订单详情)
+### order/Get_Order_Detail_C POST(获取订单详情)
 参数|定义
 ---|---
 order_id|订单的id
@@ -45,7 +45,7 @@ order_id|订单的id
 
 ```
 
-### record/Card_Order_Exist_C POST(分享的卡是否存在订单)
+### order/Card_Order_Exist_C POST(分享的卡是否存在订单)
 参数|定义
 ---|---
 card_id|卡的id
@@ -90,7 +90,7 @@ lend_id|卡主的id
 
 ```
 
-### record/Request_Order_Exist_C POST(请求的卡是否存在订单)
+### order/Request_Order_Exist_C POST(请求的卡是否存在订单)
 参数|定义
 ---|---
 request_id|请求卡的id
@@ -133,7 +133,7 @@ borrow_id|借卡用户的id
 
 ```
 
-### record/Update_Record_C POST(更新借卡记录)
+### order/Update_Record_C POST(更新借卡记录)
 参数|定义
 ---|---
 id|借卡记录的id
@@ -147,7 +147,7 @@ to_id|待柯展更新
 }
 ```
 
-### record/Get_Order_List_C POST(获取动态)
+### order/Get_Order_List_C POST(获取动态)
 参数|定义
 ---|---
 page_size|页数
