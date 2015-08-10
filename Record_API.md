@@ -10,8 +10,9 @@ order_id|订单的id
   "message": "success",
   "data": [
                      {
-                         "id": 210,
+                        
                          "card":{
+                             "card_id":1,
                              "card_type": 1（分享）/2(请求),
                              "shop_name": "唯实国际文化交流中心-美容美发",
                              "shop_img": [
@@ -22,10 +23,10 @@ order_id|订单的id
                              "shop_latitude": 38.928734,
                              "discount": 7(only has if card_type=1),
                              "trade_type": 3,
-                             "service_charge":2.5 (only has if card_type=2)
+                             "service_charge":2.5 (only has if card_type=1)
                          },
                         "order":{
-                              "id":1,
+                              "order_id":1,
                               "status": 0(0:交流状态,1:同意借卡状态，2：已经还卡,3:已经付款),
                               "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
                               "borrow_name": "张三",
@@ -44,7 +45,7 @@ order_id|订单的id
 
 ```
 
-### record/Order_Exist_C POST(是否存在订单)
+### record/Card_Order_Exist_C POST(分享的卡是否存在订单)
 参数|定义
 ---|---
 card_id|卡的id
@@ -54,10 +55,11 @@ lend_id|卡主的id
 {
   "status": 0,
   "message": "success",
-  "data": [
+  "data": [ 
+         {
               "is_exist":0(not has)/1,
               "order":{
-                              "id":1,
+                              "order_id":1,
                               "status": 0(0:交流状态,1:同意借卡状态，2：已经还卡,3:已经付款),
                               "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
                               "borrow_name": "张三",
@@ -69,52 +71,63 @@ lend_id|卡主的id
                               "t_return": "2015-05-26 16:54:03",
                               "t_pay": "2015-05-26 16:54:03",
                         },
-              "latest_chat":
+               "card":{
+                             "card_id":1,
+                             "shop_name": "唯实国际文化交流中心-美容美发",
+                             "shop_img": [
+                                         "http://7xixyl.com1.z0.glb.clouddn.com/oyIsQt_qe34G6HvKRLzoq6fTE"
+                                    ],
+                             "shop_location": "东城区永定门外大街101号百荣世贸商城1期4楼A区中厅南侧",
+                             "shop_longitude": 119.89324,
+                             "shop_latitude": 38.928734,
+                             "discount": 7,
+                             "trade_type": 3,
+                             "service_charge":2.5 
+                    }
+            } 
          ]
 }
 
 ```
 
-### record/Get_Request_Record_C POST(获取借卡记录)
+### record/Request_Order_Exist_C POST(请求的卡是否存在订单)
 参数|定义
 ---|---
 request_id|请求卡的id
 borrow_id|借卡用户的id
-lend_id|卡主的id
-
 ```json
 {
   "status": 0,
   "message": "success",
   "data": [
-                     {
-                       "id": 210,
-                        "shop_name": "唯实国际文化交流中心-美容美发",
-                        "shop_img": {
-                                              0: "http://7xixyl.com1.z0.glb.clouddn.com/oyIsQt_qe34G6HvKRLzoq6fTE-dEcard1433422164822"
-                                    },
-                        "shop_location": "东城区永定门外大街101号百荣世贸商城1期4楼A区中厅南侧",
-                        "shop_longitude": 119.89324,
-                        "shop_latitude": 38.928734,
-                        "discount": 7,
-                        "trade_type": 3,
-                        "status": 0,
-                        "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
-                        "borrow_name": "张三",
-                        "borrow_gender": "男",
-                        "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
-                        "lend_name":"李四",
-                        "lend_avatar":null,
-                        "t_apply": "2015-05-26 16:54:03",
-                        "t_agree": "2015-05-26 16:54:03",
-                        "t_return": "2015-05-26 16:54:03",
-                        "t_pay": "2015-05-26 16:54:03",
-                        "t_ver_pay": "2015-05-26 16:54:03",
-                        "t_cancel": "2015-05-26 16:54:03",
-                        "card_type": 1,
-                        "last_chat": "Hello world!",
-                        "last_chat_time": "2015-05-26 16:54:03",
-                     },
+            {
+              "is_exist":0(not has)/1,
+              "order":{
+                              "order_id":1,
+                              "status": 0(0:交流状态,1:同意借卡状态，2：已经还卡,3:已经付款),
+                              "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "borrow_name": "张三",
+                              "borrow_gender": "男",
+                              "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "lend_name":"李四",
+                              "lend_avatar":"",
+                              "t_agree": "2015-05-26 16:54:03",
+                              "t_return": "2015-05-26 16:54:03",
+                              "t_pay": "2015-05-26 16:54:03",
+                        },
+               "request":{
+                             "request_id":1,
+                             "shop_name": "唯实国际文化交流中心-美容美发",
+                             "shop_img": [
+                                         "http://7xixyl.com1.z0.glb.clouddn.com/oyIsQt_qe34G6HvKRLzoq6fTE"
+                                    ],
+                             "shop_location": "东城区永定门外大街101号百荣世贸商城1期4楼A区中厅南侧",
+                             "shop_longitude": 119.89324,
+                             "shop_latitude": 38.928734,
+                             "trade_type": 3,
+                    }
+         
+           } 
          ]
 }
 
@@ -134,11 +147,9 @@ to_id|待柯展更新
 }
 ```
 
-### record/Get_Record_List_C POST(获取动态)
+### record/Get_Order_List_C POST(获取动态)
 参数|定义
 ---|---
-longitude|用户的经度
-latitude|用户的纬度
 page_size|页数
 page_num|每页的个数
 
@@ -147,34 +158,38 @@ page_num|每页的个数
   "status": 0,
   "message": "success",
   "data": [
-                     {
-                        "id": 210,
-                        "shop_name": "唯实国际文化交流中心-美容美发",
-                        "shop_img": {
-                                              0: "http://7xixyl.com1.z0.glb.clouddn.com/oyIsQt_qe34G6HvKRLzoq6fTE-dEcard1433422164822"
-                                    },
-                        "shop_location": "东城区永定门外大街101号百荣世贸商城1期4楼A区中厅南侧",
-                        "shop_longitude": 119.89324,
-                        "shop_latitude": 38.928734,
-                        "discount": 7,
-                        "trade_type": 3,
-                        "status": 0,
-                        "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
-                        "borrow_name": "张三",
-                        "borrow_gender": "男",
-                        "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
-                        "lend_name":"李四",
-                        "lend_avatar":null,
-                        "t_apply": "2015-05-26 16:54:03",
-                        "t_agree": "2015-05-26 16:54:03",
-                        "t_return": "2015-05-26 16:54:03",
-                        "t_pay": "2015-05-26 16:54:03",
-                        "t_ver_pay": "2015-05-26 16:54:03",
-                        "t_cancel": "2015-05-26 16:54:03",
-                        "card_type": 1,
-                        "last_chat": "Hello world!",
-                        "last_chat_time": "2015-05-26 16:54:03",
-                     },
+                  {
+                        "card":{
+                             "card_id":1,
+                             "card_type": 1（分享）/2(请求),
+                             "shop_name": "唯实国际文化交流中心-美容美发",
+                             "shop_img": [
+                                         "http://7xixyl.com1.z0.glb.clouddn.com/oyIsQt_qe34G6HvKRLzoq6fTE"
+                                    ],
+                             "shop_location": "东城区永定门外大街101号百荣世贸商城1期4楼A区中厅南侧",
+                             "shop_longitude": 119.89324,
+                             "shop_latitude": 38.928734,
+                             "discount": 7(only has if card_type=1),
+                             "trade_type": 3,
+                             "service_charge":2.5 (only has if card_type=1)
+                         },
+                        "order":{
+                              "order_id":1,
+                              "status": 0(0:交流状态,1:同意借卡状态，2：已经还卡,3:已经付款),
+                              "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "borrow_name": "张三",
+                              "borrow_gender": "男",
+                              "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "lend_name":"李四",
+                              "lend_avatar":"",
+                              "t_agree": "2015-05-26 16:54:03",
+                              "t_return": "2015-05-26 16:54:03",
+                              "t_pay": "2015-05-26 16:54:03",
+                        },
+             "chat_message":{
+                  "type":1(文字)/2(图片)/3(语音),
+                  "content":"hello xiaoke"
+              }
          ]
 }
 
