@@ -23,25 +23,33 @@ lend_id|持卡人
 参数|定义
 ---|---
 type|发送的类型（1=聊天，2=订单状态改变，3=审核信用，4=客服）
-data：json格式
-```json
-{
+data（json格式）
+```json  
+{ 
+    // type=1
     "order_id": 0,   
-    "time": "*****"
+    "time": "*****",
+    "chat_message":{
+        "type":1(文字)/2(图片)/3(语音),
+        "content":"hello xiaoke"
+     } 
 }
 ```
 
 ```json
 {
+    //type=2
     "order_id": 0,   
-    "time": "*****"
+    "time": "*****",
+    "order_status":2
 }
 ```
 
 ```json
 {
+     //type=3
     "real_name_check": 0,   
-    "per_photo_check": 0,
+    "per_photo_check": 1,  //通过
     "id_facade_check": 0,   
     "work_card_check": 0,   
     "work_unit_check": 0,   
@@ -50,7 +58,12 @@ data：json格式
 
 ```json
 {
-    "time": "*****"
+    // type=4
+    "time": "*****",
+    "chat_message":{
+        "type":1(文字)/2(图片)/3(语音),
+        "content":"hello xiaoke"
+     } 
 }
 ```
 
