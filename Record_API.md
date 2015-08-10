@@ -1,9 +1,7 @@
 ### record/Get_Record_C POST(获取借卡记录)
 参数|定义
 ---|---
-card_id|卡的id
-borrow_id|借主的id
-lend_id|卡主的id
+order_id|卡的id
 
 ```json
 {
