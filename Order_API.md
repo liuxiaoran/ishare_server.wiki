@@ -31,8 +31,10 @@ order_id|订单的id
                               "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
                               "borrow_name": "张三",
                               "borrow_gender": "男",
+                              "borrow_avatar":""
                               "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
                               "lend_name":"李四",
+                              "lend_gender":"女",
                               "lend_avatar":"",
                               "t_agree": "2015-05-26 16:54:03",
                               "t_return": "2015-05-26 16:54:03",
@@ -64,8 +66,10 @@ lend_id|卡主的id
                               "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
                               "borrow_name": "张三",
                               "borrow_gender": "男",
+                              "borrow_avatar":""
                               "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
                               "lend_name":"李四",
+                              "lend_gender":"女",
                               "lend_avatar":"",
                               "t_agree": "2015-05-26 16:54:03",
                               "t_return": "2015-05-26 16:54:03",
@@ -108,8 +112,10 @@ borrow_id|借卡用户的id
                               "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
                               "borrow_name": "张三",
                               "borrow_gender": "男",
+                              "borrow_avatar":""
                               "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
                               "lend_name":"李四",
+                              "lend_gender":"女",
                               "lend_avatar":"",
                               "t_agree": "2015-05-26 16:54:03",
                               "t_return": "2015-05-26 16:54:03",
@@ -177,8 +183,10 @@ page_num|每页的个数
                               "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
                               "borrow_name": "张三",
                               "borrow_gender": "男",
+                              "borrow_avatar":""
                               "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
                               "lend_name":"李四",
+                              "lend_gender":"女",
                               "lend_avatar":"",
                               "t_agree": "2015-05-26 16:54:03",
                               "t_return": "2015-05-26 16:54:03",
