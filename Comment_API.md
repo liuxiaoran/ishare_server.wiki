@@ -36,8 +36,6 @@ rating|float|用户评分, 0-5的一位小数, 如3.5，4.5
 参数名称|数据类型|备注
 ---|---|---
 id|int|该条评论的id
-card_id|int|卡的id
-rating|float|该条评论的评分
 
 返回值
 ```json
