@@ -168,7 +168,6 @@ page_size|每页显示个数
 参数|定义
 ---|---
 id|card_id
-owner|持卡者openid
 shop_name|店的名称
 shop_longitude|店的经度
 shop_latitude|店的纬度
