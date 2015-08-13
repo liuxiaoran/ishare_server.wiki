@@ -8,7 +8,7 @@ order_id|订单的id
 {
   "status": 0,
   "message": "success",
-  "data": [
+  "data": {
                      {
                         
                          "card":{
@@ -42,7 +42,7 @@ order_id|订单的id
                         }
   
                      },
-         ]
+         }
 }
 
 ```
