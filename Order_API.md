@@ -139,7 +139,7 @@ borrow_id|借卡用户的id
 
 ```
 
-### order/Update_Record_C POST(更新借卡记录)
+### order/Update_Order_C POST(更新借卡记录)
 参数|定义
 ---|---
 id|借卡记录的id
