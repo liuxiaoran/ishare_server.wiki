@@ -9,8 +9,7 @@ order_id|订单的id
   "status": 0,
   "message": "success",
   "data": {
-                     {
-                        
+                     
                          "card":{
                              "card_id":1,
                              "card_type": 1（分享）/2(请求),
@@ -41,7 +40,7 @@ order_id|订单的id
                               "t_pay": "2015-05-26 16:54:03",
                         }
   
-                     },
+                   
          }
 }
 
