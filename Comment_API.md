@@ -61,8 +61,8 @@ page_size|int|页面的大小
     "message": "success",
     "data": 
     {
-        total:11,
-        comment:
+        "total":11,
+        "comment":
         [
             {
                 "id": "1",
