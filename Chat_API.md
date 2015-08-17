@@ -15,6 +15,9 @@ is_owner|是否是卡主（1=卡主，0=不是）
 {
     "status": 0,   
     "message": "success"
+    "data":{
+          "order_id":12
+    }
 }
 ```
 ### JPush推送：（发送者的昵称，发送的内容，额外字段），下面是Extra字段的定义
