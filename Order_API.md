@@ -56,8 +56,7 @@ lend_id|卡主的id
 {
   "status": 0,
   "message": "success",
-  "data": [ 
-         {
+  "data": {
               "is_exist":0(not has)/1,
               "order":{
                               "order_id":1,
@@ -88,7 +87,7 @@ lend_id|卡主的id
                              "service_charge":2.5 
                     }
             } 
-         ]
+    
 }
 
 ```
