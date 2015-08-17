@@ -101,7 +101,7 @@ borrow_id|借卡用户的id
 {
   "status": 0,
   "message": "success",
-  "data": [
+  "data": 
             {
               "is_exist":0(not has)/1,
               "order":{
@@ -132,7 +132,7 @@ borrow_id|借卡用户的id
                     }
          
            } 
-         ]
+         
 }
 
 ```
