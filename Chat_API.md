@@ -6,7 +6,7 @@ to_user|接收消息方openid
 type|内容类型：0=文本，1=图片，2=音频
 content|内容
 card_id|卡的id
-＊card_type|借卡记录的类型，1为从分享中借的卡(即从已有卡中借的)，2为从找卡请求中的借卡
+card_type|借卡记录的类型，1为从分享中借的卡(即从已有卡中借的)，2为从找卡请求中的借卡
 borrow_id|借卡人
 lend_id|持卡人
 
