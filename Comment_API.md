@@ -60,17 +60,21 @@ page_size|int|页面的大小
     "status": 0,
     "message": "success",
     "data": 
-    [
-        {
-            "id": "1",
-            "card_id": "48",
-            "comment": "这个卡很不错",
-            "rating": "3.5",
-            "time": "2015-05-30 19:27:13",
-            "nickname": "杨俊林",
-            "avatar": "http://wx.qlogo.cn/mmopen/nua0lvd6eyoYGRUZWdomqvVFGT7Td3egD8HH4SlFiab7EJyYm9Om4h2163UicVdrEcwItHuc7yXPsDWWhN6fGZ5D3vQ3vaIjrU/0",
-            "gender": "男",
-        },
-    ]
+    {
+        total:11,
+        comment:
+        [
+            {
+                "id": "1",
+                "card_id": "48",
+                "comment": "这个卡很不错",
+                "rating": "3.5",
+                "time": "2015-05-30 19:27:13",
+                "nickname": "杨俊林",
+                "avatar": "http://wx.qlogo.cn/mmopen/nua0lvd6eyoYGRUZWdomqvVFGT7Td3egD8HH",
+                "gender": "男",
+             },
+        ]
+    }
 }
 ```
