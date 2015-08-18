@@ -196,3 +196,18 @@ page_num|每页的个数
 
 ```
 
+### order/Update_Pay_C POST(获取动态)
+参数|定义
+---|---
+order_id|订单号
+pay|交易金额
+
+```json
+{
+  "status": 0,
+  "message": "success",
+  "data": null
+}
+
+```
+
