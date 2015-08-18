@@ -196,7 +196,7 @@ page_num|每页的个数
 
 ```
 
-### order/Update_Pay_C POST(获取动态)
+### order/Update_Pay_C POST(修改交易金额)
 参数|定义
 ---|---
 order_id|订单号
