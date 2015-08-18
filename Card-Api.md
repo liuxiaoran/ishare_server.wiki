@@ -31,7 +31,7 @@ location_id|发卡人的地址id
 参数|定义
 ---|---
 distance|距离
-sort_type|排序类型
+sort_type|排序类型(0=折扣排序，1=卡主距离排序，2=店距离排序)
 trade_type|行业类型
 longitude|用户经度
 latitude|用户纬度
