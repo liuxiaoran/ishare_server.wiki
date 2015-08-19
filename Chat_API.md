@@ -32,7 +32,8 @@ data（json格式）
     "time": "*****",
     "chat_message":{
         "type":1(文字)/2(图片)/3(语音),
-        "content":"hello xiaoke"
+        "content":"hello xiaoke",
+        "from_name":"xiaoke"
      } 
 }
 ```
