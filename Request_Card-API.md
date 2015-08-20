@@ -134,3 +134,40 @@ id|借卡请求的id
     "message": "success"
 }
 ```
+
+#### 得到请求详情 request/Get_Request_Card_C `GET`
+参数名称|备注
+---|---
+id请求id
+
+响应
+```json
+{
+   "status": 0,
+    "message": "success",
+    "data": 
+    
+        {
+"id": 1,
+"owner_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+"shop_name": "东方名剪(知春路店)",
+"shop_location": "知春路17-11",
+"shop_longitude": 116.349234,
+"shop_latitude": 39.9832343,
+"publish_time": "2015-06-03 14:31:37",
+"discount": 6.5,
+"ware_type": 1,
+"trade_type": 1,
+"description": "求一张理发卡",
+"user_longitude": 116.348897,
+"user_latitude": 39.983271,
+"nickname": "杨俊林",
+"avatar": "http:\/\/wx.qlogo.cn\/mmopen\/nua0lvd6eyoYGRUZWdomqvVFGT7Td3egD8HH4SlFiab7EJyYm9Om4h2163UicVdrEcwItHuc7yXPsDWWhN6fGZ5D3vQ3vaIjrU\/0",
+"requester_gender": "男",
+"distance": 0.00000011491589000140612,
+"shop_distance": 1.7,
+        }
+    
+}
+}
+```
