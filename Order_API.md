@@ -145,6 +145,7 @@ borrow_id|借卡用户的id
 ---|---
 id|借卡记录的id
 status|借卡记录的状态 
+pay|交易金额(可选)
 ```json
 {
     "status": 0,
