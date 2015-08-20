@@ -281,11 +281,12 @@ page_size|每页的个数
 ```
 
 
-### card/Delete_Card_C `GET`
+### card/Update_Card_Status_C `GET`
 
 参数|定义
 ---|---
 card_id|需要删除的卡的id
+status(0=可用，1=停用，2=删除)
 
 返回结果
 ```json
