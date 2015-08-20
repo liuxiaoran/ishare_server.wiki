@@ -281,7 +281,7 @@ page_size|每页的个数
 ```
 
 
-### card/Update_Card_Status_C `GET`
+### card/Update_Card_Status_C ` `
 
 参数|定义
 ---|---
