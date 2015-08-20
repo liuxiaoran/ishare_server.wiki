@@ -146,7 +146,6 @@ id请求id
    "status": 0,
     "message": "success",
     "data": 
-    
         {
 "id": 1,
 "owner_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
@@ -168,6 +167,6 @@ id请求id
 "shop_distance": 1.7,
         }
     
-}
+
 }
 ```
