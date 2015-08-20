@@ -38,6 +38,8 @@ order_id|订单的id
                               "t_agree": "2015-05-26 16:54:03",
                               "t_return": "2015-05-26 16:54:03",
                               "t_pay": "2015-05-26 16:54:03",
+                              "service_charge": 2.4,
+                              "pay":300
                         }
   
                    
@@ -72,6 +74,8 @@ lend_id|卡主的id
                               "t_agree": "2015-05-26 16:54:03",
                               "t_return": "2015-05-26 16:54:03",
                               "t_pay": "2015-05-26 16:54:03",
+                              "service_charge": 2.4,
+                              "pay":300
                         },
                "card":{
                              "card_id":1,
@@ -118,6 +122,8 @@ borrow_id|借卡用户的id
                               "t_agree": "2015-05-26 16:54:03",
                               "t_return": "2015-05-26 16:54:03",
                               "t_pay": "2015-05-26 16:54:03",
+                              "service_charge": 2.4,
+                              "pay":300
                         },
                "request":{
                              "request_id":1,
@@ -173,7 +179,8 @@ page_num|每页的个数
                              "shop_latitude": 38.928734,
                              "discount": 7(only has if card_type=1),
                              "trade_type": 3,
-                             "service_charge":2.5 (only has if card_type=1)
+                             "service_charge":2.5 (only has if card_type=1),
+                             "pay":300
                          },
                         "order":{
                               "order_id":1,
@@ -210,4 +217,3 @@ pay|交易金额
 }
 
 ```
-
