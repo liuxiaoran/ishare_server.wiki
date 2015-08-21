@@ -148,23 +148,24 @@ id请求id
     "data": 
         {
 "id": 1,
-"owner_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
 "shop_name": "东方名剪(知春路店)",
 "shop_location": "知春路17-11",
 "shop_longitude": 116.349234,
 "shop_latitude": 39.9832343,
+"shop_distance": 1.7,
 "publish_time": "2015-06-03 14:31:37",
 "discount": 6.5,
 "ware_type": 1,
 "trade_type": 1,
 "description": "求一张理发卡",
-"user_longitude": 116.348897,
-"user_latitude": 39.983271,
-"nickname": "杨俊林",
-"avatar": "http:\/\/wx.qlogo.cn\/mmopen\/nua0lvd6eyoYGRUZWdomqvVFGT7Td3egD8HH4SlFiab7EJyYm9Om4h2163UicVdrEcwItHuc7yXPsDWWhN6fGZ5D3vQ3vaIjrU\/0",
+"requester_longitude": 116.348897,
+"requester_latitude": 39.983271,
+"requester_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+"requester_nickname": "杨俊林",
+"requester_avatar": "http:\/\/wx.qlogo.cn\/mmopen\/nua0lvd6eyoYGRUZWdomqvVFGT7Td3egD8HH4SlFiab7EJyYm9Om4h2163U",
 "requester_gender": "男",
-"distance": 0.00000011491589000140612,
-"shop_distance": 1.7,
+"requester_distance": 0.00000011491589000140612,
+
         }
     
 
