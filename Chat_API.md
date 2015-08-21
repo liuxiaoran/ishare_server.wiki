@@ -72,8 +72,7 @@ data（json格式）
 ### chat/Query_Chat_C`GET`
 参数|定义
 ---|---
-user|用户的openid
-chat|聊天对象的openid
+order_id|订单id
 time|查询时间点之前的聊天记录
 size|条数
 返回结果:
