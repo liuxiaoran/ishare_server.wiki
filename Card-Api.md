@@ -69,6 +69,7 @@ page_size|每页显示个数
                         "owner_latitude(卡主纬度)":33.2444,
                         "available_addr":"XX公寓",
                         "owner_distance(与卡主距离)":0.456,
+                        "check_credit(用户的信用等级)":11111(依次表示真实姓名，个人照片，身份证，工作单位，工牌)
                      },
 
          ]
