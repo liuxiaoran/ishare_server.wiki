@@ -1,7 +1,6 @@
 ### chat/Add_Service_Chat_C`POST`
 参数|定义
 ---|---
-to_user|接收消息方openid
 content|内容
 content_type|内容类型(1=文字，2=图片，3=语言)
 
