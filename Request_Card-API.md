@@ -135,7 +135,7 @@ id|借卡请求的id
 }
 ```
 
-#### 得到请求详情 request/Get_Request_Card_C `GET`
+#### 得到请求详情 request/Get_Request_Detail_C `GET`
 参数名称|备注
 ---|---
 id请求id
