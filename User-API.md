@@ -35,9 +35,16 @@ phone_type|手机类型（1=安卓，0=ios）
     "status": 0,   
     "message": "success",
     "data":{
+                 "phone":"12345667890",
                  "nickname":"**",
                  "avatar":"1s43rdf5t4",
-                 "gender":1
+                 "gender":"男",
+                 "real_name":"",
+                 "per_photo":"",
+                 "id_facade":"",
+                 "id_back":"",
+                 "work_unit":"",
+                 "work_card":""
            }
 }
 ```
@@ -77,4 +84,3 @@ work_card|工牌（可选）
     "message": "success",
 }
 ```
-
