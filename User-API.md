@@ -22,7 +22,8 @@ phone_type|手机类型（1=安卓，0=ios）
                  "id_facade":"",
                  "id_back":"",
                  "work_unit":"",
-                 "work_card":""
+                 "work_card":"",
+                 "check_credit":1111111
            }
 }
 ```
@@ -44,7 +45,8 @@ phone_type|手机类型（1=安卓，0=ios）
                  "id_facade":"",
                  "id_back":"",
                  "work_unit":"",
-                 "work_card":""
+                 "work_card":"",
+                 "check_credit":1111111
            }
 }
 ```
