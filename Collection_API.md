@@ -73,3 +73,28 @@ page_size|请求的每页的个数
               },
          ]
 }
+
+### collection/Get_Collection_C `POST`
+
+返回结果
+```json
+{
+  "status": 0,
+  "message": "success",
+  "data": {
+    "ids": [
+      10,
+      11,
+      40,
+      41,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ]
+  }
+}
