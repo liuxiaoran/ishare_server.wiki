@@ -93,7 +93,7 @@ work_card|工牌（可选）
 {
   "status":0,
   "message":"",
-  "role_type":0(visitor),1(loginUser),2(BindedPhoneLoginUser)
+  "role_type":0(visitor)/1(loginUser)/2(BindedPhoneLoginUser)
 
 }
 ```
