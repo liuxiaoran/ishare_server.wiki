@@ -82,7 +82,7 @@ page_size|请求的每页的个数
   "status": 0,
   "message": "success",
   "data": {
-    "ids": [
+    "card_ids": [
       10,
       11,
       40,
