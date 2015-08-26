@@ -73,9 +73,9 @@ page_size|请求的每页的个数
               },
          ]
 }
+```
 
 ### collection/Get_Collection_C `POST`
-
 返回结果
 ```json
 {
@@ -98,3 +98,4 @@ page_size|请求的每页的个数
     ]
   }
 }
+```
