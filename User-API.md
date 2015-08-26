@@ -87,13 +87,4 @@ work_card|工牌（可选）
 }
 ```
 
-### user/Get_User_Role_C `POST`
-响应:
-```json
-{
-  "status":0,
-  "message":"",
-  "role_type":0(visitor)/1(loginUser)/2(BindedPhoneLoginUser)
 
-}
-```
