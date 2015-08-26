@@ -1,4 +1,4 @@
-### ＊user/Login_C `POST`
+### user/Login_C `POST`
 这个接口的返回值需要app解耦
 
 参数|定义
@@ -84,5 +84,16 @@ work_card|工牌（可选）
 {
     "status": 0,   
     "message": "success",
+}
+```
+
+### user/Get_User_Role_C `POST`
+响应:
+```json
+{
+  "status":0,
+  "message":"",
+  "role_type":0(visitor),1(loginUser),2(BindedPhoneLoginUser)
+
 }
 ```
