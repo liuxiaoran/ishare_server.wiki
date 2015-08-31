@@ -277,6 +277,7 @@ page_size|每页的个数
                         "rating_num": 0,
                         "comment_num": 0,
                         "lend_count": 15
+                        "status":0,1,2(0:可用 1:停用 2:删除)
                      },
          ]
 }
