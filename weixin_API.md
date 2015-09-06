@@ -11,7 +11,7 @@ phone_type|手机类型（1=安卓，0=ios）
 {
     "status": 0,   
     "message": "success",
-    "data":{
+    "data(新用户部分字段没有)":{
                  "key":"asd4562",
                  "phone":"12345667890",
                  "nickname":"**",
