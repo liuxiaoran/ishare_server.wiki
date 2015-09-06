@@ -1,4 +1,4 @@
-### chat/Add_Service_Chat_C`POST`
+### service/Add_Service_Chat_C`POST`
 参数|定义
 ---|---
 content|内容
