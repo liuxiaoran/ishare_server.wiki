@@ -71,7 +71,8 @@ data（json格式）
 ```json
 {
   // type=5
-  "key":"*******"
+  "key":"*******",
+  "last_login_time":""
 }
 ```
 
