@@ -201,6 +201,57 @@ page_num|每页的个数
 
 ```
 
+### order/Get_Near_Order_List_C POST(获取动态)
+参数|定义
+---|---
+city_id|城市id
+user_longitude|用户的经度
+user_latitude|用户纬度
+page_size|页数
+page_num|每页的个数
+
+```json
+{
+  "status": 0,
+  "message": "success",
+  "data": [
+                  {
+                        "card":{
+                             "card_id":1,
+                             "card_type": 1（分享）/2(请求),
+                             "shop_name": "唯实国际文化交流中心-美容美发",
+                             "shop_img": [
+                                         "http://7xixyl.com1.z0.glb.clouddn.com/oyIsQt_qe34G6HvKRLzoq6fTE"
+                                    ],
+                             "shop_location": "东城区永定门外大街101号百荣世贸商城1期4楼A区中厅南侧",
+                             "shop_longitude": 119.89324,
+                             "shop_latitude": 38.928734,
+                             "discount": 7(only has if card_type=1),
+                             "trade_type": 3,
+                             "service_charge":2.5 (only has if card_type=1)
+                         },
+                        "order":{
+                              "order_id":1,
+                              "status": 0(0:交流状态,1:同意借卡状态，2：已经还卡,3:已经付款),
+                              "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "borrow_name": "张三",
+                              "borrow_gender": "男",
+                              "borrow_avatar":""
+                              "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "lend_name":"李四",
+                              "lend_gender":"女",
+                              "lend_avatar":"",
+                              "t_agree": "2015-05-26 16:54:03",
+                              "t_return": "2015-05-26 16:54:03",
+                              "t_pay": "2015-05-26 16:54:03",
+                              "pay":300
+                        }
+                }
+         ]
+}
+
+```
+
 ### order/Update_Pay_C POST(修改交易金额)
 参数|定义
 ---|---
