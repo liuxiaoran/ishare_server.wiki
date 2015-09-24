@@ -46,7 +46,7 @@ page_size|每页显示个数
   "data":[
                      {
                         "card_id":123123,
-                        "uid(卡主的id)":"oyIsQtxPMgr1WyeIEGxUlg_TZYhc",
+                        "uid(卡主的id)":1,
                         "shop_name":"元泽美发",
                         "ware_type":1,
                         "discount":8.5,
@@ -114,7 +114,7 @@ page_size|每页的个数
   "data":[
                       {
                         "id": 192,
-                        "uid": "oyIsQtxPMgr1WyeIEGxUlg_TZYhc",
+                        "uid": 1,
                         "shop_name": "审美造型(田村店)",
                         "ware_type": 0,
                         "discount": 7,
@@ -172,7 +172,7 @@ card_id|卡的id
   "data":{
           
                         "card_id":123123,
-                        "owner_id(卡主的id)":"oyIsQtxPMgr1WyeIEGxUlg_TZYhc",
+                        "uid(卡主的id)":1,
                         "shop_name":"元泽美发",
                         "ware_type":1,
                         "discount":8.5,
