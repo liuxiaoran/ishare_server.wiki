@@ -27,11 +27,11 @@ order_id|订单的id
                         "order":{
                               "order_id":1,
                               "status": 0(0:交流状态,1:同意借卡状态，2：已经还卡,3:已经付款),
-                              "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "borrow_uid": 1,
                               "borrow_name": "张三",
                               "borrow_gender": "男",
                               "borrow_avatar":""
-                              "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "lend_uid": 2,
                               "lend_name":"李四",
                               "lend_gender":"女",
                               "lend_avatar":"",
@@ -62,11 +62,11 @@ lend_id|卡主的id
               "order":{
                               "order_id":1,
                               "status": 0(0:交流状态,1:同意借卡状态，2：已经还卡,3:已经付款),
-                              "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "borrow_uid": 1,
                               "borrow_name": "张三",
                               "borrow_gender": "男",
                               "borrow_avatar":""
-                              "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "lend_uid": 2,
                               "lend_name":"李四",
                               "lend_gender":"女",
                               "lend_avatar":"",
@@ -109,11 +109,11 @@ borrow_id|借卡用户的id
               "order":{
                               "order_id":1,
                               "status": 0(0:交流状态,1:同意借卡状态，2：已经还卡,3:已经付款),
-                              "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "borrow_uid": 1,
                               "borrow_name": "张三",
                               "borrow_gender": "男",
                               "borrow_avatar":""
-                              "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "lend_id": 2,
                               "lend_name":"李四",
                               "lend_gender":"女",
                               "lend_avatar":"",
@@ -182,11 +182,11 @@ page_num|每页的个数
                         "order":{
                               "order_id":1,
                               "status": 0(0:交流状态,1:同意借卡状态，2：已经还卡,3:已经付款),
-                              "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "borrow_uuid": 1,
                               "borrow_name": "张三",
                               "borrow_gender": "男",
                               "borrow_avatar":""
-                              "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "lend_uid": 2,
                               "lend_name":"李四",
                               "lend_gender":"女",
                               "lend_avatar":"",
@@ -233,11 +233,11 @@ page_num|每页的个数
                         "order":{
                               "order_id":1,
                               "status": 0(0:交流状态,1:同意借卡状态，2：已经还卡,3:已经付款),
-                              "borrow_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "borrow_uid": 1,
                               "borrow_name": "张三",
                               "borrow_gender": "男",
                               "borrow_avatar":""
-                              "lend_id": "oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                              "lend_uid": 2,
                               "lend_name":"李四",
                               "lend_gender":"女",
                               "lend_avatar":"",
