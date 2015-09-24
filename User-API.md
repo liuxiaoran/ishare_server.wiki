@@ -17,7 +17,7 @@ phone_type|手机类型（1=安卓，0=ios）
                  "phone":"12345667890",
                  "nickname":"**",
                  "avatar":"1s43rdf5t4",
-                 "lastest_login_time":"2014-05-06 11:12:13"
+                 "lastest_login_time":"2014-05-06 11:12:13",
                  "gender":"男",
                  "real_name":"",
                  "per_photo":"",
