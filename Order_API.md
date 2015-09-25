@@ -156,6 +156,9 @@ pay|交易金额(可选)
 ### order/Get_Order_List_C POST(获取动态)
 参数|定义
 ---|---
+city_id|城市id
+user_longitude|用户的经度
+user_latitude|用户纬度
 page_size|页数
 page_num|每页的个数
 
@@ -163,7 +166,9 @@ page_num|每页的个数
 {
   "status": 0,
   "message": "success",
-  "data": [
+  "data": {
+      "type":1(附近的)/2(个人的动态),
+      "list":[
                   {
                         "card":{
                              "card_id":1,
@@ -197,6 +202,7 @@ page_num|每页的个数
                         }
                 }
          ]
+      }
 }
 
 ```
