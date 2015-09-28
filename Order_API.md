@@ -230,7 +230,7 @@ pay|交易金额
 
 ```
 
-### order/Get_Prepay `POST`
+### order/Get_Pay_Info `POST`
 参数|定义
 ---|---
 order_id|订单号
