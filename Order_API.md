@@ -229,3 +229,24 @@ pay|交易金额
 }
 
 ```
+
+### order/Get_Prepay `POST`
+参数|定义
+---|---
+order_id|订单号
+
+返回
+```json
+{
+  "status":0,
+  "message":"",
+  "data":{
+      "appid":"",
+      "partnerid":"",
+      "prepayid":"",
+      "packageValue":"",
+      "nonceStr":"",
+      "timeStamp":"",
+      "sign":""
+  }
+}```
