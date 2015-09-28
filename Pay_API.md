@@ -13,8 +13,7 @@ order_id|订单号
     "message": "success",
     "data":{
                  "wallet":100,
-                 "pay":200,
-                 "out_trade_no":"12345667890(流水号)",
+                 "pay":200
            }
 }
 ```
