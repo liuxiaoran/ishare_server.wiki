@@ -89,4 +89,20 @@ work_card|工牌（可选）
 }
 ```
 
+### user/Get_Credit_C `POST`
+
+响应：
+```json
+{
+    "status": 0,   
+    "message": "success",
+    "data": :{
+                 "real_name":"",
+                 "per_photo":"",
+                 "id_facade":"",
+                 "check_credit":1111111
+           }
+}
+```
+
 
