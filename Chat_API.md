@@ -73,7 +73,7 @@ data（json格式）
     "time": "*****",
     "data":{
         "order_id":5(支付金额改变),
-        "status":"hello xiaoke"
+        "status":"hello xiaoke",
         "old_pay":12,
         "new_pay":12,
         "time":2009-09-09 12:12:12
@@ -84,6 +84,12 @@ data（json格式）
   // type=6
   "key":"*******",
   "last_login_time":""
+}
+```json
+{
+  // type=7(提现)
+  "time":"*******",
+  "money":""
 }
 ```
 
