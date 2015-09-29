@@ -71,8 +71,6 @@ data（json格式）
 ```json
 {
     // type=5
-    "time": "*****",
-    "data":{
         "order_id":5(支付金额改变),
         "status":"hello xiaoke",
         "old_pay":12,
