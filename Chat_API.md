@@ -76,7 +76,7 @@ data（json格式）
         "old_pay":12,
         "new_pay":12,
         "time":2009-09-09 12:12:12
-     } 
+    
 }
 ```
 ```json
