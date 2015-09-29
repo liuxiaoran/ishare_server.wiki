@@ -67,7 +67,18 @@ data（json格式）
         "content":"hello xiaoke"
      } 
 }
-```
+```json
+{
+    // type=5
+    "time": "*****",
+    "data":{
+        "order_id":5(支付金额改变),
+        "status":"hello xiaoke"
+        "old_pay":12,
+        "new_pay":12,
+        "time":2009-09-09 12:12:12
+     } 
+}
 ```json
 {
   // type=6
