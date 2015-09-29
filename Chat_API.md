@@ -67,6 +67,7 @@ data（json格式）
         "content":"hello xiaoke"
      } 
 }
+```
 ```json
 {
     // type=5
@@ -79,12 +80,14 @@ data（json格式）
         "time":2009-09-09 12:12:12
      } 
 }
+```
 ```json
 {
   // type=6
   "key":"*******",
   "last_login_time":""
 }
+```
 ```json
 {
   // type=7(提现)
