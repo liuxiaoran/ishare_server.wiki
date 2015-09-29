@@ -96,7 +96,7 @@ work_card|工牌（可选）
 {
     "status": 0,   
     "message": "success",
-    "data": :{
+    "data": {
                  "real_name":"",
                  "per_photo":"",
                  "id_facade":"",
