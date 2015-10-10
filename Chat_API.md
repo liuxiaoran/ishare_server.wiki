@@ -122,3 +122,32 @@ size|条数
          ]
 }
 ```
+
+### chat/Get_Chat_C`GET`
+参数|定义
+---|---
+card_id|卡id
+time|查询时间点之前的聊天记录
+size|条数
+返回结果:
+```json
+{
+    "status": 0,   
+    "message": "success"
+    "data": [
+                     {
+                        "id":505,
+                        "order_id":161,
+                        "card_id":193,
+                        "card_type":1,
+                        "from_user":"oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                        "to_user":"oyIsQt3cJEVQEK4-dFdD1M__tPQk",
+                        "type":1,
+                        "content":"Hello world",
+                        "time":"2015-06-30 03:24:59",
+                        "status":1,
+                     },
+
+         ]
+}
+```
