@@ -250,3 +250,18 @@ order_id|订单号
       "sign":""
   }
 }```
+
+### order/Create_Order_C`POST`
+参数|定义
+---|---
+order_id|订单号
+
+返回
+```json
+{
+  "status":0,
+  "message":"",
+  "data":{
+      "order_id": 123
+  }
+}```
