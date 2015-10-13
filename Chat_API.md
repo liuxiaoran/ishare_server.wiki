@@ -96,7 +96,7 @@ data（json格式）
 ```json
 {
   //type=8
-    "order_id": 0,   
+    "new_order_id": 0,   
     "time": "*****",
     "old_order_id":1
   
