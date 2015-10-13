@@ -98,6 +98,7 @@ data（json格式）
   //type=8
     "order_id": 0,   
     "time": "*****",
+    "old_order_id":1
   
 
 }
