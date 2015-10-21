@@ -108,6 +108,7 @@ data（json格式）
 参数|定义
 ---|---
 order_id|订单id
+to_uid|聊天对方的uid
 time|查询时间点之前的聊天记录
 size|条数
 返回结果:
