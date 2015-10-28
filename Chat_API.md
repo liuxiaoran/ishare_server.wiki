@@ -138,7 +138,7 @@ size|条数
 参数|定义
 ---|---
 card_id|卡id
-time|查询时间点之前的聊天记录
+last_chatid|上次取得的最老一条chatid
 size|条数
 返回结果:
 ```json
