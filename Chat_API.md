@@ -50,6 +50,7 @@ data（json格式）
 ```json
 {
      //type=3
+    "check_status":1,
     "real_name_check": 0,   
     "per_photo_check": 1,  //通过
     "id_facade_check": 0,   
